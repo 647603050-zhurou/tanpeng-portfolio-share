@@ -1,5 +1,9 @@
 // Match the requested homepage reference while retaining the existing anchors.
 function refineHome() {
+  // Keep the action clear on touch screens, including dynamically added cards.
+  document.querySelectorAll(".v2-project-card > button .v2-project-image > span").forEach((hint) => {
+    if (hint.textContent !== "点击查看项目详情 ↗") hint.textContent = "点击查看项目详情 ↗";
+  });
   const hero = document.querySelector(".v2-hero");
   if (!hero || hero.classList.contains("is-reference-home")) return;
   const title = hero.querySelector(".v2-hero-title");
