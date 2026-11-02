@@ -97,8 +97,9 @@ function mobileImageUrl(raw) {
   if (!raw || !window.matchMedia("(max-width: 700px)").matches) return raw;
   const url = new URL(raw, document.baseURI);
   if (url.origin !== location.origin || url.pathname.includes("/mobile/")) return raw;
-  const match = url.pathname.match(/\/(projects|luoxiaofen)\/([^/]+\.webp)$/);
-  return match ? new URL(match[1] + "/" + match[2], mobileAssetRoot).href : raw;
+  const match = url.pathname.match(/\/(projects|luoxiaofen|sports)\/([^/]+\.webp)$/);
+  if (!match || (match[1] === "sports" && match[2].startsWith("cover"))) return raw;
+  return new URL(match[1] + "/" + match[2], mobileAssetRoot).href;
 }
 
 const trackedImages = new Map();

@@ -1,5 +1,8 @@
 // Standalone case added to the existing, compiled V2 and Lite portfolios.
 const asset = (file) => new URL(`./luoxiaofen/${file}?v=20261014-luo1`, import.meta.url).href;
+const displayAsset = (file) => window.matchMedia("(max-width: 700px)").matches
+  ? new URL(`./mobile/luoxiaofen/${file.split("?")[0]}`, import.meta.url).href
+  : asset(file);
 const chapters = [
   {
     number: "01",
@@ -144,7 +147,7 @@ function openCase() {
         <p>BRAND IDENTITY · IP · APPLICATION · 2020</p>
         <h2 id="luoxiaofen-case-title">螺小粉<small>LUOXIAOFEN</small></h2>
       </div>
-      <figure class="v2-case-hero"><img src="${asset("luoxiaofen-01.webp")}" alt="螺小粉视觉识别系统" width="2560" height="1440" decoding="async"></figure>
+      <figure class="v2-case-hero"><img src="${displayAsset("luoxiaofen-01.webp")}" alt="螺小粉视觉识别系统" width="2560" height="1440" decoding="async"></figure>
       <section class="v2-case-summary">
         <p>围绕“螺蛳粉生产队”，用人物角色、产品图形与蓝红配色建立品牌识别，再延展到餐饮物料、宣传推广和门店场景。</p>
         <span>品牌视觉 / 标志组合 · 角色与辅助图形<br>应用展示 / 点餐物料 · 包装 · 门店效果图</span>
@@ -176,7 +179,7 @@ function addProject() {
     card.innerHTML = `
       <button type="button" aria-label="打开螺小粉项目详情">
         <div class="v2-project-meta"><span>03</span><p>BRAND IDENTITY · IP · APPLICATION</p><time>2020</time></div>
-        <div class="v2-project-image"><img src="${asset("luoxiaofen-67.webp")}" alt="螺小粉品牌与门店设计展示" width="2560" height="1440" loading="lazy" decoding="async"><span>OPEN CASE ↗</span></div>
+        <div class="v2-project-image"><img src="${displayAsset("luoxiaofen-67.webp")}" alt="螺小粉品牌与门店设计展示" width="2560" height="1440" loading="lazy" decoding="async"><span>OPEN CASE ↗</span></div>
         <div class="v2-project-name"><h3>螺小粉</h3><p>LUOXIAOFEN</p></div>
       </button>`;
     card.querySelector("button").addEventListener("click", openCase);

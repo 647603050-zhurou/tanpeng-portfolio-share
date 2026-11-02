@@ -143,9 +143,23 @@
   .v2-hero-bottom a { min-width: 112px; flex: 0 0 auto; font-size: 8px; letter-spacing: 1px; gap: 14px; }
 }
 
-.v2-project-card button:focus-visible .v2-project-image > span {
+.v2-project-card .v2-project-image > span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 52px;
+  max-width: calc(100% - 48px);
+  padding: 14px 22px;
+  border: 1px solid #ffffff66;
+  border-radius: 3px;
+  background: #080908f2;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: .04em;
   opacity: 1;
   transform: none;
+  pointer-events: none;
 }
 
 /* Touch visitors need a visible action without hovering over the cover. */
