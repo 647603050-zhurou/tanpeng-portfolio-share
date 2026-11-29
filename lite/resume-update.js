@@ -1,7 +1,7 @@
 const updatedPhone = "+8617807809326";
 const updatedExperience = [
   {
-    date: "2024.04—2026.08",
+    date: "2024.04—2026.10",
     company: "广州尚嘉体育传媒有限公司",
     role: "设计 · APP 推广 / 赛事海报 / 公众号 / 社媒视觉",
   },
