@@ -3,12 +3,28 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+            (() => {
+              const covers = {"home":{"files":[[480,"media/480/projects/baobao-18.webp"],[840,"media/840/projects/baobao-18.webp"]],"sizes":"(min-width: 1100px) 650px, (min-width: 720px) 64vw, 88vw"},"baobao":{"files":[[480,"media/480/projects/baobao-space-1.webp"],[840,"media/840/projects/baobao-space-1.webp"]],"sizes":"(min-width: 1100px) 1180px, 94vw"},"mozuofang":{"files":[[480,"media/480/projects/mozuofang-space-02.webp"],[840,"media/840/projects/mozuofang-space-02.webp"]],"sizes":"(min-width: 1100px) 1180px, 94vw"},"luoxiaofen":{"files":[[480,"media/480/luoxiaofen/luoxiaofen-67.webp"],[840,"media/840/luoxiaofen/luoxiaofen-67.webp"]],"sizes":"(min-width: 1100px) 1180px, 94vw"},"commercial":{"files":[[480,"media/480/projects/page-38.webp"],[840,"media/840/projects/page-38.webp"]],"sizes":"(min-width: 1100px) 1180px, 94vw"},"sports":{"files":[[480,"media/480/sports/cover-display.webp"],[840,"media/840/sports/cover-display.webp"]],"sizes":"(min-width: 1100px) 1180px, 94vw"}};
+              const project = new URLSearchParams(location.search).get('project');
+              const cover = Object.hasOwn(covers, project) ? covers[project] : covers.home;
+              const link = document.createElement('link');
+              if (!('imageSrcset' in link)) return;
+              link.rel = 'preload';
+              link.as = 'image';
+              link.fetchPriority = 'high';
+              link.imageSizes = cover.sizes;
+              link.imageSrcset = cover.files.map(([width, file]) => new URL(file, document.baseURI).href + ' ' + width + 'w').join(', ');
+              document.head.append(link);
+            })();
+        </script>
     <meta name="theme-color" content="#100f0e" />
+    <link rel="icon" href="data:," />
     <meta name="robots" content="noindex" />
     <meta name="description" content="谭鹏的视觉与品牌设计作品集，涵盖品牌识别、包装、门店应用、商业海报和体育赛事视觉。" />
     <title>谭鹏 · 视觉与品牌设计作品集</title>
-    <script type="module" crossorigin src="/tanpeng-portfolio-share/v4/assets/index-BPdBRwXp.js"></script>
-    <link rel="stylesheet" crossorigin href="/tanpeng-portfolio-share/v4/assets/index-DL2ovCE_.css">
+    <script type="module" crossorigin src="/tanpeng-portfolio-share/v4/assets/index-Du6Zop8-.js"></script>
+    <link rel="stylesheet" crossorigin href="/tanpeng-portfolio-share/v4/assets/index-CAiKxyiM.css">
   </head>
   <body>
     <div id="root"></div>
