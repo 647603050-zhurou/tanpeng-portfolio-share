@@ -1,0 +1,121 @@
+{
+  "title": "丸摩堂",
+  "en": "ONE MORE TIME",
+  "hero": "wanmotang/portfolio-cover.webp",
+  "summary": "将门店效果图与品牌识别手册节选放在一起，展示丸摩堂的字标、配色和熊猫角色如何延展到鲜果茶门店。",
+  "thinking": [],
+  "chapters": [
+    {
+      "title": "门店空间效果图",
+      "intro": "从门头、入口与点单区，到座位和灯箱，展示字标、熊猫角色与黄色在店内外的应用。",
+      "images": [
+        {
+          "file": "wanmotang/storefront.webp",
+          "label": "门店正面全景",
+          "wide": true
+        },
+        {
+          "file": "wanmotang/entrance.webp",
+          "label": "入口与玻璃橱窗"
+        },
+        {
+          "file": "wanmotang/service-counter.webp",
+          "label": "点单区与菜单灯箱"
+        },
+        {
+          "file": "wanmotang/seating.webp",
+          "label": "门店座位与圆形灯箱"
+        },
+        {
+          "file": "wanmotang/interior-display.webp",
+          "label": "墙面海报与空间标识"
+        },
+        {
+          "file": "wanmotang/outdoor-mascot.webp",
+          "label": "室外熊猫装置与座位"
+        },
+        {
+          "file": "wanmotang/brand-wall.webp",
+          "label": "店内字标与展示墙"
+        }
+      ]
+    },
+    {
+      "title": "标志与色彩",
+      "intro": "从中文名、英文标志到熊猫图形，用黄、白和深色建立茶饮品牌的基本识别。",
+      "images": [
+        {
+          "file": "wanmotang/bilingual-logo.webp",
+          "label": "中英文字标组合"
+        },
+        {
+          "file": "wanmotang/brand-lockup.webp",
+          "label": "品牌主标志与品类字样"
+        },
+        {
+          "file": "wanmotang/panda-symbol.webp",
+          "label": "熊猫识别图形"
+        },
+        {
+          "file": "wanmotang/brand-colors.webp",
+          "label": "品牌标准色"
+        }
+      ]
+    },
+    {
+      "title": "熊猫 IP 与延展",
+      "intro": "从角色造型与三视图，到主题造型、色彩版本和鲜果茶产品组合。",
+      "images": [
+        {
+          "file": "wanmotang/panda-character.webp",
+          "label": "熊猫角色立体造型"
+        },
+        {
+          "file": "wanmotang/panda-turnaround.webp",
+          "label": "熊猫角色三视图"
+        },
+        {
+          "file": "wanmotang/panda-themes.webp",
+          "label": "熊猫主题造型系列"
+        },
+        {
+          "file": "wanmotang/panda-variants.webp",
+          "label": "熊猫角色色彩延展"
+        },
+        {
+          "file": "wanmotang/panda-tea.webp",
+          "label": "熊猫角色与鲜果茶形象",
+          "wide": true
+        }
+      ]
+    },
+    {
+      "title": "标识应用规范",
+      "intro": "通过制图、留白、对比度和图片背景示例，说明标识在不同版面中的使用方式。",
+      "images": [
+        {
+          "file": "wanmotang/wordmark-grid.webp",
+          "label": "中英文字标制图",
+          "wide": true
+        },
+        {
+          "file": "wanmotang/panda-grid.webp",
+          "label": "熊猫图形制图"
+        },
+        {
+          "file": "wanmotang/logo-clear-space.webp",
+          "label": "主标志安全空间"
+        },
+        {
+          "file": "wanmotang/logo-contrast.webp",
+          "label": "标志与底色对比规范"
+        },
+        {
+          "file": "wanmotang/photo-backgrounds.webp",
+          "label": "标志在图片背景中的应用"
+        }
+      ]
+    }
+  ],
+  "gallery": []
+}

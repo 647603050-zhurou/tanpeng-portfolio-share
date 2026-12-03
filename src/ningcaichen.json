@@ -1,0 +1,89 @@
+{
+  "title": "宁采臣",
+  "en": "CAICHEN",
+  "hero": "ningcaichen/ningcaichen-01.webp",
+  "summary": "项目为宁采臣采耳文化体验馆建立视觉识别。方案从宫廷美学和采耳器具中提取造型与色彩，用人物标志、橙色和线描插画串起门店标识、服务流程与器物应用。",
+  "thinking": [
+    {
+      "title": "项目方向",
+      "text": "把古法采耳放进当代体验馆的语境，让顾客从门店标识辨认品牌，也能通过流程图和服务物料理解体验内容。"
+    },
+    {
+      "title": "视觉方法",
+      "text": "用拱形轮廓承载人物标志，参考宫廷建筑与纹样组织色彩，再把采耳工具的细长造型提炼成可以重复编排的线条。"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "品牌定位与灵感",
+      "intro": "从宫廷建筑、纹饰和采耳器具中提取线索，将传统采耳放进当代体验馆的设计语境。",
+      "images": [
+        { "file": "ningcaichen/ningcaichen-02.webp", "label": "品牌定位" },
+        { "file": "ningcaichen/ningcaichen-03.webp", "label": "宫廷美学、古法采耳与当代设计" },
+        { "file": "ningcaichen/ningcaichen-05.webp", "label": "宫廷建筑与色彩参考" },
+        { "file": "ningcaichen/ningcaichen-07.webp", "label": "采耳器具与形态参考" }
+      ]
+    },
+    {
+      "title": "标志、色彩与辅助图形",
+      "intro": "人物、拱形边框和字标组成基本识别，橙色与灰金色搭配器具线条和场景插画。",
+      "images": [
+        { "file": "ningcaichen/ningcaichen-10.webp", "label": "标志图形及造型来源", "wide": true },
+        { "file": "ningcaichen/ningcaichen-11.webp", "label": "横竖标志组合" },
+        { "file": "ningcaichen/ningcaichen-12.webp", "label": "品牌专用字体" },
+        { "file": "ningcaichen/ningcaichen-13.webp", "label": "品牌标准色与辅助色" },
+        { "file": "ningcaichen/ningcaichen-14.webp", "label": "辅助图形" },
+        { "file": "ningcaichen/ningcaichen-15.webp", "label": "辅助图形应用示例", "wide": true }
+      ]
+    },
+    {
+      "title": "体验流程与器物",
+      "intro": "将同一套图形用于工具箱、纸杯、抱枕和贴纸，流程示意图则按步骤交代采耳体验。",
+      "images": [
+        { "file": "ningcaichen/ningcaichen-21.webp", "label": "采耳工具箱", "wide": true },
+        { "file": "ningcaichen/ningcaichen-17.webp", "label": "托盘垫纸" },
+        { "file": "ningcaichen/ningcaichen-18.webp", "label": "纸杯" },
+        { "file": "ningcaichen/ningcaichen-20.webp", "label": "抱枕" },
+        { "file": "ningcaichen/ningcaichen-22.webp", "label": "贴纸" },
+        { "file": "ningcaichen/ningcaichen-23.webp", "label": "采耳流程示意图一" },
+        { "file": "ningcaichen/ningcaichen-24.webp", "label": "采耳流程示意图二" }
+      ]
+    },
+    {
+      "title": "门店标识与服务物料",
+      "intro": "灯箱和玻璃贴用于门店识别，房间名牌、腰牌与提示牌对应到店后的不同使用场景。",
+      "images": [
+        { "file": "ningcaichen/ningcaichen-31.webp", "label": "门店灯箱", "wide": true },
+        { "file": "ningcaichen/ningcaichen-19.webp", "label": "玻璃贴" },
+        { "file": "ningcaichen/ningcaichen-29.webp", "label": "房间名牌" },
+        { "file": "ningcaichen/ningcaichen-25.webp", "label": "腰牌" },
+        { "file": "ningcaichen/ningcaichen-26.webp", "label": "接单人员工牌" },
+        { "file": "ningcaichen/ningcaichen-27.webp", "label": "手机收纳盒" },
+        { "file": "ningcaichen/ningcaichen-28.webp", "label": "Wi-Fi 提示牌" }
+      ]
+    },
+    {
+      "title": "空间效果图",
+      "intro": "从拱形入口到走廊和室内，展示品牌标志、暖色灯光与传统纹样在空间中的应用。",
+      "images": [
+        { "file": "ningcaichen/space-entrance.webp", "label": "拱形入口全景", "wide": true },
+        { "file": "ningcaichen/space-entry-sign.webp", "label": "入口拱廊与引导标识" },
+        { "file": "ningcaichen/space-brand-wall.webp", "label": "品牌标志墙" },
+        { "file": "ningcaichen/space-corridor.webp", "label": "走廊灯光与发光字" },
+        { "file": "ningcaichen/space-lounge.webp", "label": "休息区陈设" },
+        { "file": "ningcaichen/space-interior.webp", "label": "室内座席与灯光" },
+        { "file": "ningcaichen/space-fans.webp", "label": "扇形装饰背景墙" }
+      ]
+    },
+    {
+      "title": "宣传与推广物料",
+      "intro": "将品牌插画与版式延展到集赞卡、项目介绍海报和招商折页。",
+      "images": [
+        { "file": "ningcaichen/ningcaichen-39.webp", "label": "项目介绍海报", "wide": true },
+        { "file": "ningcaichen/ningcaichen-35.webp", "label": "集赞卡" },
+        { "file": "ningcaichen/ningcaichen-40.webp", "label": "招商折页" }
+      ]
+    }
+  ],
+  "gallery": []
+}
