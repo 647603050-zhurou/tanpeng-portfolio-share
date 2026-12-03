@@ -1,0 +1,3 @@
+/dist/*
+!/dist/media/
+__pycache__/

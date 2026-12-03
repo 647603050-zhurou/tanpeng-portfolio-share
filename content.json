@@ -1,0 +1,712 @@
+{
+  "experience": [
+    {
+      "company": "广州尚嘉体育传媒有限公司",
+      "date": "2024.04—2026.10",
+      "role": "设计 · APP 推广 / 赛事海报 / 公众号 / 社媒视觉"
+    },
+    {
+      "company": "广西感谢圈信息技术有限公司",
+      "date": "2023.12—2024.03",
+      "role": "平面设计师 · 电商详情页 / 包装 / 活动视觉"
+    },
+    {
+      "company": "南宁市西乡塘区食品药品安全管理服务协会",
+      "date": "2022.09—2023.12",
+      "role": "平面设计师 · 文化建设 / 宣传系统"
+    },
+    {
+      "company": "南宁市壹号品牌管理有限公司",
+      "date": "2022.02—2022.09",
+      "role": "平面设计师 · 品牌管理 / 门店活动 / 运营策划"
+    },
+    {
+      "company": "广西盛凌信息科技有限公司",
+      "date": "2019.05—2021.12",
+      "role": "市场推广 / 地推 · 线上线下销售 / 台式机组装 / 校园宽带推广与安装"
+    }
+  ],
+  "headline": "在策略、审美与执行之间，\n构建可被记住的视觉体验。",
+  "intro": "拥有行业实践经验的视觉与品牌设计师，近年聚焦体育赛事与数字内容，也参与过品牌识别、包装、电商及商业海报项目。熟悉从主题视觉到公众号、社媒和直播封面的多场景设计，持续将AI纳入创作流程，并保持对细节与落地质量的判断。",
+  "projects": [
+    {
+      "category": "BRAND STRATEGY · VIS · PACKAGING · 2025",
+      "chapters": [
+        {
+          "images": [
+            {
+              "description": "以“超级烘焙屋 / SUPER BAKE”明确品牌定位，用大字号 SUPER 与黄色建立直接的视觉记忆。",
+              "file": "projects/baobao-02.webp",
+              "label": "品牌核心定位",
+              "wide": false
+            },
+            {
+              "description": "围绕“吃鲍堡，没烦恼 / EAT BAOBAO NO WORRIES”表达轻松、快乐的品牌态度，与面包角色共同形成传播语言。",
+              "file": "projects/baobao-03.webp",
+              "label": "品牌核心广告语",
+              "wide": false
+            },
+            {
+              "description": "中文名称、英文标识与面包角色形成不同组合，适配横向、竖向及小尺寸应用。",
+              "file": "projects/page-8.webp",
+              "label": "标志与角色组合",
+              "wide": true
+            },
+            {
+              "description": "从黄色购物篮与面包产品中提取色彩和形态线索，将“丰富”与“烘焙”的概念融入品牌识别与面包角色。",
+              "file": "projects/baobao-4.webp",
+              "label": "品牌设计与灵感来源",
+              "wide": true
+            }
+          ],
+          "intro": "以“超级烘焙屋”为品牌表达，将醒目的黄色、厚重的字标与面包角色组合起来，建立轻松、直接的视觉识别。",
+          "title": "品牌定位与标志"
+        },
+        {
+          "images": [
+            {
+              "description": "牛角包、甜甜圈、蛋挞与汉堡等产品被转化为简洁的轮廓插画，与大字号 SUPER 构成主视觉。",
+              "file": "projects/baobao-14.webp",
+              "label": "烘焙产品插画",
+              "wide": true
+            },
+            {
+              "description": "通过面包角色、弧形标语、圆形标签与功能图标，建立适合重复组合的品牌元素。",
+              "file": "projects/baobao-15.webp",
+              "label": "角色与辅助图形",
+              "wide": false
+            },
+            {
+              "description": "将烤面包机、打蛋器、量杯等工具与产品、角色共同编排，补充品牌的日常烘焙语境。",
+              "file": "projects/baobao-16.webp",
+              "label": "烘焙场景插画",
+              "wide": false
+            }
+          ],
+          "intro": "从烘焙产品和日常制作场景中提取图形，让品牌识别延展为可组合的插画、角色动作与辅助元素。",
+          "title": "图形语言与角色延展"
+        },
+        {
+          "images": [
+            {
+              "description": "从基础识别延展到日常使用的品牌物料。",
+              "file": "projects/page-12.webp",
+              "label": "物料设计",
+              "wide": false
+            },
+            {
+              "description": "以角色形象与 SUPER 字样形成醒目的胸牌视觉，延续黄色与黑白的对比。",
+              "file": "projects/page-14.webp",
+              "label": "胸牌应用",
+              "wide": false
+            },
+            {
+              "description": "以大字号 SUPER 和面包角色建立第一视觉焦点，让不同包装共享同一套品牌语言。",
+              "file": "projects/baobao-18.webp",
+              "label": "手提纸袋与餐盒",
+              "wide": true
+            },
+            {
+              "description": "以角色版和插画版两种构图展示包装延展，在共同色彩与字标下形成不同视觉节奏。",
+              "file": "projects/baobao-19.webp",
+              "label": "产品包装纸袋",
+              "wide": false
+            },
+            {
+              "description": "将产品插画、品牌标语与品类信息集中编排，展示视觉系统在带提手包装上的应用。",
+              "file": "projects/baobao-20.webp",
+              "label": "冻点类包装",
+              "wide": false
+            }
+          ],
+          "intro": "将字标、角色和插画延展到胸牌、手提袋与食品包装中，针对不同载体调整图形密度和信息层级，保持统一识别。",
+          "title": "物料与包装应用"
+        },
+        {
+          "images": [
+            {
+              "description": "以黄色招牌、大字标与面包角色构成门头识别，两侧窗口延续品牌图形与色彩。",
+              "file": "projects/baobao-space-1.webp",
+              "label": "门头整体效果",
+              "wide": true
+            },
+            {
+              "description": "将功能图标、面包角色与 BAO 标识组合到窗口及立体标识中，展示平面元素的空间延展。",
+              "file": "projects/baobao-space-2.webp",
+              "label": "门头左侧窗口",
+              "wide": false
+            },
+            {
+              "description": "通过面包图形、角色表情与玻璃上的品牌标语，形成面向街道的展示画面。",
+              "file": "projects/baobao-space-3.webp",
+              "label": "橱窗与角色展示",
+              "wide": false
+            },
+            {
+              "description": "以横向插画串联产品、烘焙工具和角色，并将角色形象延展到座凳与桌面细节。",
+              "file": "projects/baobao-space-4.webp",
+              "label": "墙面插画与休憩区",
+              "wide": true
+            },
+            {
+              "description": "黄色灯带、顶部标语与墙面插画呼应品牌识别，展现陈列、收银和休憩区域的整体关系。",
+              "file": "projects/baobao-space-5.webp",
+              "label": "室内空间整体效果",
+              "wide": false
+            },
+            {
+              "description": "将包装展示、柜台字标与墙面角色共同置于空间中，呈现不同品牌触点之间的视觉联系。",
+              "file": "projects/baobao-space-6.webp",
+              "label": "陈列区与收银台",
+              "wide": false
+            }
+          ],
+          "intro": "通过门头、橱窗、墙面插画与产品陈列的空间效果图，展示品牌色彩、角色和辅助图形如何延展到门店场景。",
+          "title": "门店空间效果图"
+        }
+      ],
+      "en": "SUPER BAKE",
+      "gallery": [],
+      "hero": "projects/baobao-01.webp",
+      "role": "ROLE / 品牌策略 · 视觉系统 · 商业应用",
+      "summary": "以醒目的黄色与面包角色，建立一家“贩卖快乐的烘焙屋”的品牌识别，再从图形系统延展到日常物料、食品包装与门店场景。",
+      "thinking": [
+        {
+          "text": "在烘焙品牌中建立清晰的视觉记忆，同时让标志、角色与辅助图形能够适配不同尺寸和材质的物料，保持识别的一致性。",
+          "title": "项目挑战"
+        },
+        {
+          "text": "以黄色、黑白对比和粗体字标构成基础识别；围绕面包角色、烘焙产品与工具建立可组合的图形语言，再按不同包装的版面调整图形与文字的层级。",
+          "title": "设计方法"
+        }
+      ],
+      "title": "鲍堡芝"
+    },
+    {
+      "category": "BRAND RENEWAL · IP · APPLICATION · 2025",
+      "chapters": [
+        {
+          "images": [
+            {
+              "description": "围绕手作奶茶展开品牌表达，为标志、角色与应用物料建立共同的视觉基调。",
+              "file": "projects/page-22.webp",
+              "label": "品牌概念",
+              "wide": false
+            },
+            {
+              "description": "将角色图形、中英文字标与“手作奶茶”品类标识组合，呈现品牌的基础识别。",
+              "file": "projects/page-26.webp",
+              "label": "基础标志组合",
+              "wide": false
+            },
+            {
+              "description": "将奶茶杯与阿嬷形象结合为图形标志，以人物特征传达品牌的亲近感。",
+              "file": "projects/mozuofang-logo-inspiration.webp",
+              "label": "标志设计与灵感来源",
+              "wide": true
+            },
+            {
+              "description": "以鲜茶绿与自然蓝形成主要色彩对比，辅以鲜果黄和清新绿，为不同应用提供统一的色彩依据。",
+              "file": "projects/mozuofang-colors.webp",
+              "label": "品牌标准色与辅助色",
+              "wide": true
+            }
+          ],
+          "intro": "以阿嬷形象与奶茶杯为识别线索，结合鲜茶绿、自然蓝和叶片元素，建立亲切、清新的手作奶茶品牌视觉。",
+          "title": "标志与色彩"
+        },
+        {
+          "images": [
+            {
+              "description": "以手作、奶茶、鲜果与日常情绪为线索，将图标、字形与短句组合成可延展的品牌元素，丰富包装和宣传物料的表达。",
+              "file": "projects/mozuofang-supporting-graphics.webp",
+              "label": "品牌辅助图形",
+              "wide": true
+            },
+            {
+              "description": "阿嬷调制饮品的动作与食材图形呼应手作主题，蓝绿配色和 Fresh Taste 标签强化整体识别。",
+              "file": "projects/mozuofang-keyvisual.webp",
+              "label": "手作奶茶主视觉",
+              "wide": true
+            }
+          ],
+          "intro": "围绕手作、鲜茶与“用心调制”的表达，建立标语、图标和标签等辅助元素，再将阿嬷角色与调制场景组合成品牌主视觉。",
+          "title": "辅助图形与品牌主视觉"
+        },
+        {
+          "images": [
+            {
+              "description": "以大字号英文与阿嬷角色形成两种杯身构图，绿色底版和白色底版共享同一套品牌元素。",
+              "file": "projects/mozuofang-paper-cups.webp",
+              "label": "纸杯应用",
+              "wide": false
+            },
+            {
+              "description": "将品牌字标与角色主视觉用于透明杯的杯套，保持图形与文字在小版面上的清晰识别。",
+              "file": "projects/mozuofang-cup-sleeves.webp",
+              "label": "杯套应用",
+              "wide": false
+            },
+            {
+              "description": "以蓝绿配色、品牌字标和角色图形组织袋身视觉，延续饮品包装的识别语言。",
+              "file": "projects/page-28.webp",
+              "label": "手提袋应用",
+              "wide": false
+            },
+            {
+              "description": "以统一的信息结构区分布丁、西米、西柚粒等品类，并将品牌标识延展到圆形贴纸中。",
+              "file": "projects/mozuofang-labels.webp",
+              "label": "半成品与小料标签",
+              "wide": false
+            }
+          ],
+          "intro": "把品牌字标、角色和辅助图形延展到纸杯、杯套、手提袋与小料标签中，展示同一视觉系统在不同载体上的组合方式。",
+          "title": "包装与标签应用"
+        },
+        {
+          "images": [
+            {
+              "description": "开业海报突出活动信息与角色，产品海报聚焦饮品，招聘海报强调岗位信息；三种内容沿用共同的品牌语言。",
+              "file": "projects/mozuofang-posters.webp",
+              "label": "开业、产品与招聘海报",
+              "wide": true
+            }
+          ],
+          "intro": "以开业、产品推广和招聘为不同传播主题，通过蓝绿配色、角色与食材图形保持系列海报的品牌一致性。",
+          "title": "宣传海报"
+        },
+        {
+          "images": [
+            {
+              "description": "将阿嬷奶茶杯标志、中英文字标与品类标识用于门头，入口边框和窗面图形延续绿色识别。",
+              "file": "projects/mozuofang-space-02.webp",
+              "label": "门头整体效果",
+              "wide": true
+            },
+            {
+              "description": "以绿色点单标识和墙面图形串联吧台与座席，呈现两类区域之间的整体视觉关系。",
+              "file": "projects/mozuofang-space-07.webp",
+              "label": "点单区与休憩区",
+              "wide": false
+            },
+            {
+              "description": "将菜单、出杯标识和 KEEP OPTIMISTIC 标语融入吧台立面，展示品牌信息在服务区域中的层级。",
+              "file": "projects/mozuofang-space-09.webp",
+              "label": "出杯区与菜单",
+              "wide": false
+            },
+            {
+              "description": "从正面视角呈现菜单区、吧台与座席的组合，绿色灯带与蓝色圆点呼应品牌配色。",
+              "file": "projects/mozuofang-space-06.webp",
+              "label": "吧台与座席全景",
+              "wide": true
+            },
+            {
+              "description": "将阿嬷角色、食材图形、大字号英文与品牌短句延展为横向墙面画面。",
+              "file": "projects/mozuofang-space-04.webp",
+              "label": "品牌墙正面全景",
+              "wide": true
+            },
+            {
+              "description": "通过近距离视角展示角色、Fresh Taste 标签与座席区域之间的关系，补充图形在空间中的应用细节。",
+              "file": "projects/mozuofang-space-03.webp",
+              "label": "品牌墙近景",
+              "wide": true
+            },
+            {
+              "description": "以重复的绿色方格形成空间中的色彩焦点，与门侧品牌标识共同延续视觉识别。",
+              "file": "projects/mozuofang-space-05.webp",
+              "label": "绿色方格墙面",
+              "wide": false
+            },
+            {
+              "description": "将“好奶好茶”字样与奶盒线稿用于入口附近墙面，让辅助图形从平面物料延展到空间。",
+              "file": "projects/mozuofang-space-08.webp",
+              "label": "入口与辅助图形",
+              "wide": false
+            }
+          ],
+          "intro": "通过门头、吧台、座席与品牌墙的空间效果图，展示蓝绿配色、阿嬷角色和辅助图形在门店场景中的应用。",
+          "title": "门店空间效果图"
+        }
+      ],
+      "en": "MOZUOFANG",
+      "gallery": [],
+      "hero": "projects/page-28.webp",
+      "role": "ROLE / 品牌策略 · 视觉系统 · 商业应用",
+      "summary": "以阿嬷形象与奶茶杯为识别线索，用蓝绿配色建立亲切、清新的手作奶茶品牌视觉，并延展到包装、标签、宣传海报与门店场景。",
+      "thinking": [
+        {
+          "text": "在茶饮品牌中建立具有亲近感的视觉识别，同时让标志、角色与色彩在杯身、标签及宣传物料中保持清晰、一致。",
+          "title": "项目挑战"
+        },
+        {
+          "text": "从阿嬷形象、奶茶杯与茶叶中提取图形线索，以鲜茶绿和自然蓝构建色彩系统；再通过角色、英文排版与辅助图形的不同组合，适配包装和海报的信息层级。",
+          "title": "设计方法"
+        }
+      ],
+      "title": "嬷作坊"
+    },
+    {
+      "category": "BRAND IDENTITY · IP · APPLICATION · 2020",
+      "chapters": [
+        {
+          "images": [
+            {
+              "description": "角色与品牌字标形成横向和竖向组合，适配不同版面的识别需求。",
+              "file": "luoxiaofen/luoxiaofen-13.webp",
+              "label": "标志组合规范",
+              "wide": true
+            },
+            {
+              "description": "围绕选料、熬制、浇汤与卤味处理建立角色场景，让制作主题转化为可延展的图形。",
+              "file": "luoxiaofen/luoxiaofen-14.webp",
+              "label": "制作场景辅助图形",
+              "wide": true
+            },
+            {
+              "description": "将产品插画、店铺线稿、标语和文字标签组合为图形系统，丰富品牌在不同触点中的表达。",
+              "file": "luoxiaofen/luoxiaofen-15.webp",
+              "label": "辅助图形组合",
+              "wide": true
+            },
+            {
+              "description": "以人物互动、螺蛳粉和卤味插画构成主画面，放射形背景强化香辣、热闹的视觉氛围。",
+              "file": "luoxiaofen/luoxiaofen-16.webp",
+              "label": "品牌主视觉",
+              "wide": true
+            }
+          ],
+          "intro": "以“螺蛳粉生产队”为品牌表达，结合人物角色、螺蛳粉与卤味图形，用深蓝、红色和米色建立具有烟火气的视觉识别。",
+          "title": "标志与图形系统"
+        },
+        {
+          "images": [
+            {
+              "description": "以套餐、单品与加料信息组织菜单，产品照片和品牌标识共同建立清晰的阅读层级。",
+              "file": "luoxiaofen/luoxiaofen-18.webp",
+              "label": "单页点餐菜单",
+              "wide": true
+            },
+            {
+              "description": "将角色、桌号和二维码组合，展示点餐信息与品牌识别在小尺寸桌贴上的应用。",
+              "file": "luoxiaofen/luoxiaofen-19.webp",
+              "label": "扫码点餐桌贴",
+              "wide": false
+            },
+            {
+              "description": "以大骨螺蛳粉照片、产品名称和推荐信息形成桌面宣传画面。",
+              "file": "luoxiaofen/luoxiaofen-20.webp",
+              "label": "产品推广台卡",
+              "wide": false
+            },
+            {
+              "description": "把产品图形、制作场景和标语延展到餐垫纸，沿用深蓝、红色与米色的视觉关系。",
+              "file": "luoxiaofen/luoxiaofen-21.webp",
+              "label": "餐垫纸",
+              "wide": true
+            },
+            {
+              "description": "角色主视觉与放射图形环绕杯身，展示品牌图形在立体包装上的延展。",
+              "file": "luoxiaofen/luoxiaofen-24.webp",
+              "label": "饮品纸杯",
+              "wide": false
+            },
+            {
+              "description": "以标志版和产品插画版两种构图呈现袋身设计，侧面标语延续品牌表达。",
+              "file": "luoxiaofen/luoxiaofen-31.webp",
+              "label": "外带手提纸袋",
+              "wide": false
+            },
+            {
+              "description": "以角色插画、品牌字标和二维码组合，展示正反两面的视觉与信息组织。",
+              "file": "luoxiaofen/luoxiaofen-32.webp",
+              "label": "店铺名片",
+              "wide": false
+            },
+            {
+              "description": "用大字号文字和框线结构突出提示信息，让服务指引保持品牌识别。",
+              "file": "luoxiaofen/luoxiaofen-33.webp",
+              "label": "餐具自取立牌",
+              "wide": false
+            }
+          ],
+          "intro": "把标志、角色和产品图形延展到点餐、用餐及外带物料中，以统一的色彩和版式语言串联日常品牌触点。",
+          "title": "餐饮物料与包装"
+        },
+        {
+          "images": [
+            {
+              "description": "以店铺线稿、品牌字标和面值信息组成票券式版面，延续统一的色彩和图形元素。",
+              "file": "luoxiaofen/luoxiaofen-34.webp",
+              "label": "优惠券",
+              "wide": false
+            },
+            {
+              "description": "以螺蛳粉产品照片形成视觉焦点，结合大字标题、品牌色和辅助纹理呈现宣传效果。",
+              "file": "luoxiaofen/luoxiaofen-56.webp",
+              "label": "产品海报",
+              "wide": false
+            },
+            {
+              "description": "人物与产品插画构成开业预告主画面，放射形背景和品牌标语呼应主视觉。",
+              "file": "luoxiaofen/luoxiaofen-57.webp",
+              "label": "开业预告围挡",
+              "wide": true
+            }
+          ],
+          "intro": "针对优惠、产品介绍与开业预告等传播场景，将品牌图形与具体信息结合，保持系列物料的视觉联系。",
+          "title": "宣传与推广"
+        },
+        {
+          "images": [
+            {
+              "description": "以红色招牌、品牌字标和人物标志建立门头识别，侧招与窗面图形延续品牌语言。",
+              "file": "luoxiaofen/luoxiaofen-67.webp",
+              "label": "门头整体效果",
+              "wide": true
+            },
+            {
+              "description": "将产品海报、品牌标语与辅助图形置于入口周边，补充面向街道的展示细节。",
+              "file": "luoxiaofen/luoxiaofen-68.webp",
+              "label": "入口与窗面细节",
+              "wide": false
+            },
+            {
+              "description": "圆形隔断中的品牌标识与室内产品图形相互呼应，蓝色座席延续整体色彩关系。",
+              "file": "luoxiaofen/luoxiaofen-69.webp",
+              "label": "入口隔断与座席",
+              "wide": false
+            },
+            {
+              "description": "产品插画与调料区文字成为墙面识别元素，木色背景和蓝色座席共同构成用餐场景。",
+              "file": "luoxiaofen/luoxiaofen-70.webp",
+              "label": "产品图形与用餐区域",
+              "wide": false
+            },
+            {
+              "description": "把双人角色、产品插画和标语组合到墙面，展示平面主视觉在门店空间中的延展。",
+              "file": "luoxiaofen/luoxiaofen-71.webp",
+              "label": "品牌墙与角色主视觉",
+              "wide": false
+            }
+          ],
+          "intro": "通过门头、入口、座席与品牌墙的空间效果图，展示标志、色彩与角色图形如何延展到门店场景。",
+          "title": "门店空间效果图"
+        }
+      ],
+      "en": "LUOXIAOFEN",
+      "gallery": [],
+      "hero": "luoxiaofen/luoxiaofen-01.webp",
+      "role": "品牌视觉 / 标志组合 · 角色与辅助图形\n应用展示 / 点餐物料 · 包装 · 门店效果图",
+      "summary": "围绕“螺蛳粉生产队”，用人物角色、产品图形与蓝红配色建立品牌识别，再延展到餐饮物料、宣传推广和门店场景。",
+      "thinking": [
+        {
+          "text": "在螺蛳粉与卤味的餐饮场景中建立具有烟火气的视觉识别，同时让角色与图形能够适配从小尺寸桌贴到门头、墙面等不同触点。",
+          "title": "项目挑战"
+        },
+        {
+          "text": "以“生产队”的人物角色与制作场景形成叙事线索，用深蓝、红色、米色和点状纹理构建图形语言，再根据点餐、包装、推广与空间的不同信息需求调整组合方式。",
+          "title": "设计方法"
+        }
+      ],
+      "title": "螺小粉"
+    },
+    {
+      "category": "POSTER · AIGC · ART DIRECTION · 2022—2025",
+      "chapters": [],
+      "en": "CAMPAIGN VISUALS",
+      "gallery": [
+        {
+          "description": "",
+          "file": "projects/page-36.webp",
+          "label": "商业视觉合集作品展示 1",
+          "wide": true
+        },
+        {
+          "description": "",
+          "file": "projects/page-38.webp",
+          "label": "商业视觉合集作品展示 2",
+          "wide": false
+        },
+        {
+          "description": "",
+          "file": "projects/page-40.webp",
+          "label": "商业视觉合集作品展示 3",
+          "wide": false
+        },
+        {
+          "description": "",
+          "file": "projects/page-42.webp",
+          "label": "商业视觉合集作品展示 4",
+          "wide": false
+        },
+        {
+          "description": "",
+          "file": "projects/page-44.webp",
+          "label": "商业视觉合集作品展示 5",
+          "wide": false
+        }
+      ],
+      "hero": "projects/page-38.webp",
+      "role": "ROLE / 品牌策略 · 视觉系统 · 商业应用",
+      "summary": "覆盖餐饮、医美、活动与商业传播的视觉合集，持续探索图像、字体、色彩与信息层级的表现力。",
+      "thinking": [
+        {
+          "text": "在不同品牌语境和有限画面中快速建立视觉焦点，同时保证信息清晰、风格准确并具备传播记忆。",
+          "title": "项目挑战"
+        },
+        {
+          "text": "结合高反差构图、三维素材、图像合成与 AI 辅助探索，在多样表达中保持稳定的商业完成度。",
+          "title": "设计方法"
+        }
+      ],
+      "title": "商业视觉合集"
+    },
+    {
+      "category": "SPORTS CAMPAIGN · LIVE CONTENT · 2025—2026",
+      "chapters": [
+        {
+          "images": [
+            {
+              "description": "",
+              "file": "sports/fast-preview.webp",
+              "label": "多联赛极速前瞻",
+              "wide": false
+            },
+            {
+              "description": "",
+              "file": "sports/euroleague-banner.webp",
+              "label": "欧篮联站内宣传横幅",
+              "wide": false
+            },
+            {
+              "description": "",
+              "file": "sports/mls-keyvisual.webp",
+              "label": "美职联赛事头图",
+              "wide": false
+            },
+            {
+              "description": "",
+              "file": "sports/league-keyvisual.webp",
+              "label": "德甲赛事头图",
+              "wide": false
+            }
+          ],
+          "intro": "新赛季、专题预热与赛事入口，面向站内及社交传播的不同画幅。",
+          "title": "赛事主视觉"
+        },
+        {
+          "images": [
+            {
+              "description": "",
+              "file": "sports/new-season.webp",
+              "label": "西甲新赛季主题海报",
+              "wide": false
+            },
+            {
+              "description": "",
+              "file": "sports/final-day.webp",
+              "label": "欧冠决赛海报",
+              "wide": false
+            },
+            {
+              "description": "",
+              "file": "sports/champion-spain.webp",
+              "label": "西班牙夺冠海报",
+              "wide": false
+            },
+            {
+              "description": "",
+              "file": "sports/season-finale.webp",
+              "label": "赛季结束海报",
+              "wide": false
+            }
+          ],
+          "intro": "从新赛季到决赛、夺冠与赛季收官，以人物和比赛情绪形成视觉焦点。",
+          "title": "赛事节点海报"
+        },
+        {
+          "images": [
+            {
+              "description": "",
+              "file": "sports/schedule-premier.webp",
+              "label": "英超第 1—3 轮赛程",
+              "wide": false
+            },
+            {
+              "description": "",
+              "file": "sports/schedule-bundesliga.webp",
+              "label": "德甲第 1—3 轮赛程",
+              "wide": false
+            },
+            {
+              "description": "",
+              "file": "sports/schedule-laliga.webp",
+              "label": "西甲第 1—3 轮赛程",
+              "wide": false
+            }
+          ],
+          "intro": "同一信息结构适配不同联赛，用颜色与版式帮助读者快速定位赛程。",
+          "title": "赛程信息设计"
+        },
+        {
+          "images": [
+            {
+              "description": "",
+              "file": "sports/host-dongni.webp",
+              "label": "解说员东尼栏目封面",
+              "wide": false
+            },
+            {
+              "description": "",
+              "file": "sports/host-xiaoyu.webp",
+              "label": "解说员小羽直播封面",
+              "wide": false
+            },
+            {
+              "description": "",
+              "file": "sports/live-medusa.webp",
+              "label": "美杜莎站内直播封面",
+              "wide": false
+            },
+            {
+              "description": "",
+              "file": "sports/host-xiatian.webp",
+              "label": "解说员夏天栏目封面",
+              "wide": false
+            }
+          ],
+          "intro": "站内直播与解说员栏目封面，兼顾人物识别与栏目辨识度。",
+          "title": "直播与解说内容"
+        }
+      ],
+      "en": "SPORTS & LIVE VISUALS",
+      "gallery": [],
+      "hero": "sports/cover.webp",
+      "intro": "围绕足球、篮球赛事及直播内容，作品覆盖赛季开幕、赛前预告、比赛结果、赛程整理与解说栏目。以下按传播场景选录，展示从主题海报到高频信息图与直播封面的不同表达。",
+      "role": "足球 · 篮球 / 赛事主视觉 · 赛程信息 · 直播内容\n作品精选 / 2025—2026",
+      "summary": "让赛事信息更快被看见，让每一个比赛节点都有自己的视觉记忆。",
+      "thinking": [],
+      "title": "体育赛事与直播视觉"
+    }
+  ],
+  "strengths": [
+    {
+      "description": "从策略、标志到包装和线下触点，建立一致且可持续的品牌资产。",
+      "title": "品牌系统能力"
+    },
+    {
+      "description": "把生成式 AI 融入灵感、图像探索和素材生产，拓展创意边界。",
+      "title": "AI 视觉生产力"
+    },
+    {
+      "description": "熟悉海报、电商、营销物料与线下场景，让视觉服务真实传播。",
+      "title": "商业落地能力"
+    },
+    {
+      "description": "跨餐饮、医美、互联网和品牌管理经验，快速理解业务并稳定交付。",
+      "title": "多场景执行力"
+    }
+  ]
+}
