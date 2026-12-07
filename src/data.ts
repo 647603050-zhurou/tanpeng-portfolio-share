@@ -4,17 +4,17 @@ import ningcaichen from './ningcaichen.json';
 import wanmotang from './wanmotang.json';
 import { caseCovers } from './entry-media';
 
-export type Artwork = { file: string; label: string; description?: string; wide?: boolean };
+export type Artwork = { file: string; label: string; wide?: boolean };
 export type GalleryStyle = { layout?: 'paired' | 'compact' | 'series'; columns?: 3 | 4; captions?: boolean };
-type Chapter = { title: string; intro?: string; images: Artwork[] };
+type Chapter = { title: string; images: Artwork[] };
 type SourceProject = {
-  title: string; en: string; summary?: string; hero: string; intro?: string;
+  title: string; en: string; hero: string;
   thinking: { title: string; text: string }[]; chapters: Chapter[]; gallery: Artwork[];
 };
 type ProjectSlug = keyof typeof caseCovers;
 type Presentation = {
   slug: ProjectSlug; year?: string; type: string; line: string; color: string;
-  cover: string; details?: [string, string]; nature?: string; chapterNavigation?: boolean;
+  cover: string; details?: [string, string]; nature?: string;
   galleries?: Record<string, GalleryStyle>;
 };
 const presentations: Presentation[] = [
@@ -30,7 +30,6 @@ const presentations: Presentation[] = [
     line: '门头认店，杯套认品牌，小标签认品类。', color: '#8ed46a',
     cover: caseCovers.mozuofang,
     details: ['projects/mozuofang-cup-sleeves.webp', 'projects/mozuofang-keyvisual.webp'],
-    chapterNavigation: false,
   },
   {
     slug: 'ningcaichen', type: '品牌识别 · 体验物料 · 门店标识',
@@ -38,7 +37,6 @@ const presentations: Presentation[] = [
     cover: caseCovers.ningcaichen,
     details: ['ningcaichen/ningcaichen-21.webp', 'ningcaichen/ningcaichen-31.webp'],
     nature: '物料与门店图为应用效果图',
-    chapterNavigation: false,
   },
   {
     slug: 'luoxiaofen', year: '2020', type: '餐饮品牌 · 角色 · 门店',
@@ -46,7 +44,6 @@ const presentations: Presentation[] = [
     cover: caseCovers.luoxiaofen,
     details: ['luoxiaofen/luoxiaofen-16.webp', 'luoxiaofen/luoxiaofen-31.webp'],
     nature: '门店图为应用效果图',
-    chapterNavigation: false,
   },
   {
     slug: 'wanmotang', type: '品牌识别 · 角色形象 · 门店应用',
@@ -59,7 +56,7 @@ const presentations: Presentation[] = [
     line: '把产品卖点、活动信息和视觉焦点放到同一张画面里。', color: '#a7adff',
     cover: caseCovers.commercial,
     galleries: {
-      '果汁系列': { layout: 'series', columns: 3 },
+      '果汁系列': { layout: 'series', columns: 3, captions: false },
       '饮品与甜品海报': { layout: 'series', columns: 4, captions: false },
       '螺城记与餐饮海报': { layout: 'series', columns: 3, captions: false },
       '壹号电竞海报与活动物料': { layout: 'series', columns: 3 },

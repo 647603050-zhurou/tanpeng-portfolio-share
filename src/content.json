@@ -147,7 +147,6 @@
       "gallery": [],
       "hero": "projects/baobao-01.webp",
       "role": "ROLE / 品牌策略 · 视觉系统 · 商业应用",
-      "summary": "以醒目的黄色与面包角色，建立一家“贩卖快乐的烘焙屋”的品牌识别，再从图形系统延展到日常物料、食品包装与门店场景。",
       "thinking": [
         {
           "text": "在烘焙品牌中建立清晰的视觉记忆，同时让标志、角色与辅助图形能够适配不同尺寸和材质的物料，保持识别的一致性。",
@@ -458,7 +457,6 @@
               "label": "不同的果汁"
             }
           ],
-          "intro": "用撞色、果实和产品特写表现三款果汁。",
           "title": "果汁系列"
         },
         {
@@ -480,7 +478,6 @@
               "label": "草莓碎碎念"
             }
           ],
-          "intro": "用产品特写、插画和手写标题，区分四款饮品与甜品的口味。",
           "title": "饮品与甜品海报"
         },
         {
@@ -522,7 +519,6 @@
               "label": "开业庆典易拉宝"
             }
           ],
-          "intro": "螺城记的角色插画用于灯箱，食材特写用于展示配料。同组收录夜宵活动和餐饮开业海报。",
           "title": "螺城记与餐饮海报"
         },
         {
@@ -557,7 +553,6 @@
               "wide": true
             }
           ],
-          "intro": "收录同一品牌的节气海报、活动展板、促销海报和门店提示。",
           "title": "壹号电竞海报与活动物料"
         },
         {
@@ -591,7 +586,6 @@
               "label": "美容院套餐海报"
             }
           ],
-          "intro": "将活动主题、护肤项目、套餐价格与会员权益组织在纵向版面中。",
           "title": "美业活动与会员海报"
         }
       ],
@@ -599,7 +593,6 @@
       "gallery": [],
       "hero": "commercial/drink-poster-cover.webp",
       "role": "ROLE / 品牌策略 · 视觉系统 · 商业应用",
-      "summary": "收录果汁与茶饮、餐饮、电竞节气及活动推广海报，覆盖门店灯箱、展板、社交媒体和活动长图。",
       "thinking": [
         {
           "text": "在不同品牌语境和有限画面中快速建立视觉焦点，同时保证信息清晰、风格准确并具备传播记忆。",
@@ -618,166 +611,138 @@
         {
           "images": [
             {
-              "description": "",
               "file": "sports/fast-preview.webp",
               "label": "多联赛极速前瞻",
               "wide": false
             },
             {
-              "description": "",
               "file": "sports/euroleague-banner.webp",
               "label": "欧篮联站内宣传横幅",
               "wide": false
             },
             {
-              "description": "",
               "file": "sports/mls-keyvisual.webp",
               "label": "美职联赛事头图",
               "wide": false
             },
             {
-              "description": "",
               "file": "sports/league-keyvisual.webp",
               "label": "德甲赛事头图",
               "wide": false
             },
             {
-              "description": "",
               "file": "sports/cover-display.webp",
               "label": "极速播报宣传主视觉",
               "wide": true
             }
           ],
-          "intro": "新赛季、专题预热与赛事入口，面向站内及社交传播的不同画幅。",
           "title": "赛事主视觉"
         },
         {
           "images": [
             {
-              "description": "",
               "file": "sports/new-season.webp",
               "label": "西甲新赛季主题海报",
               "wide": false
             },
             {
-              "description": "",
               "file": "sports/final-day.webp",
               "label": "欧冠决赛海报",
               "wide": false
             },
             {
-              "description": "",
               "file": "sports/champion-spain.webp",
               "label": "西班牙夺冠海报",
               "wide": false
             },
             {
-              "description": "",
               "file": "sports/season-finale.webp",
               "label": "赛季结束海报",
               "wide": false
             },
             {
-              "description": "",
               "file": "sports/poster-psg-champion.webp",
               "label": "巴黎圣日耳曼欧冠夺冠海报",
               "wide": false
             },
             {
-              "description": "",
               "file": "sports/poster-world-football-day.webp",
               "label": "世界足球日活动海报",
               "wide": false
             },
             {
-              "description": "",
               "file": "sports/poster-mls-stars.webp",
               "label": "美职联「时代巨星」海报",
               "wide": false
             },
             {
-              "description": "",
               "file": "sports/poster-bundesliga-new-year.webp",
               "label": "德甲新春海报",
               "wide": false
             },
             {
-              "description": "",
               "file": "sports/poster-alaves-getafe.webp",
               "label": "阿拉维斯对赫塔菲揭幕战海报",
               "wide": false
             },
             {
-              "description": "",
               "file": "sports/poster-musiala-return.webp",
               "label": "穆西亚拉复出海报",
               "wide": false
             }
           ],
-          "intro": "从开赛、决赛与夺冠到节日推广，用人物和赛事氛围建立视觉焦点。",
           "title": "赛事节点海报"
         },
         {
           "images": [
             {
-              "description": "",
               "file": "sports/schedule-premier.webp",
               "label": "英超第 1—3 轮赛程",
               "wide": false
             },
             {
-              "description": "",
               "file": "sports/schedule-bundesliga.webp",
               "label": "德甲第 1—3 轮赛程",
               "wide": false
             },
             {
-              "description": "",
               "file": "sports/schedule-laliga.webp",
               "label": "西甲第 1—3 轮赛程",
               "wide": false
             }
           ],
-          "intro": "同一信息结构适配不同联赛，用颜色与版式帮助读者快速定位赛程。",
           "title": "赛程信息设计"
         },
         {
           "images": [
             {
-              "description": "",
               "file": "sports/host-dongni.webp",
               "label": "解说员东尼栏目封面",
               "wide": false
             },
             {
-              "description": "",
               "file": "sports/host-xiaoyu.webp",
               "label": "解说员小羽直播封面",
               "wide": false
             },
             {
-              "description": "",
               "file": "sports/live-medusa.webp",
               "label": "美杜莎站内直播封面",
               "wide": false
             },
             {
-              "description": "",
               "file": "sports/host-xiatian.webp",
               "label": "解说员夏天栏目封面",
               "wide": false
             }
           ],
-          "intro": "站内直播与解说员栏目封面，兼顾人物识别与栏目辨识度。",
           "title": "直播与解说内容"
         }
       ],
       "en": "SPORTS & LIVE VISUALS",
       "gallery": [],
       "hero": "sports/portfolio-cover.webp",
-      "intro": "围绕足球、篮球赛事及直播内容，作品覆盖赛季开幕、赛前预告、比赛结果、赛程整理与解说栏目。以下按传播场景选录，展示从主题海报到高频信息图与直播封面的不同表达。",
       "role": "足球 · 篮球 / 赛事主视觉 · 赛程信息 · 直播内容\n作品精选 / 2025—2026",
-      "summary": "让赛事信息更快被看见，让每一个比赛节点都有自己的视觉记忆。",
       "thinking": [],
       "title": "体育赛事与直播视觉"
     }

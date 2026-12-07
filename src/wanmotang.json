@@ -2,12 +2,10 @@
   "title": "丸摩堂",
   "en": "ONE MORE TIME",
   "hero": "wanmotang/portfolio-cover.webp",
-  "summary": "将门店效果图与品牌识别手册节选放在一起，展示丸摩堂的字标、配色和熊猫角色如何延展到鲜果茶门店。",
   "thinking": [],
   "chapters": [
     {
       "title": "门店空间效果图",
-      "intro": "从门头、入口与点单区，到座位和灯箱，展示字标、熊猫角色与黄色在店内外的应用。",
       "images": [
         {
           "file": "wanmotang/storefront.webp",
@@ -42,7 +40,6 @@
     },
     {
       "title": "标志与色彩",
-      "intro": "从中文名、英文标志到熊猫图形，用黄、白和深色建立茶饮品牌的基本识别。",
       "images": [
         {
           "file": "wanmotang/bilingual-logo.webp",
@@ -64,7 +61,6 @@
     },
     {
       "title": "熊猫 IP 与延展",
-      "intro": "从角色造型与三视图，到主题造型、色彩版本和鲜果茶产品组合。",
       "images": [
         {
           "file": "wanmotang/panda-character.webp",
@@ -91,7 +87,6 @@
     },
     {
       "title": "标识应用规范",
-      "intro": "通过制图、留白、对比度和图片背景示例，说明标识在不同版面中的使用方式。",
       "images": [
         {
           "file": "wanmotang/wordmark-grid.webp",

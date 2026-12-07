@@ -94,7 +94,7 @@ function seriesWidths(items: Artwork[], columns: number) {
 export default function CaseStudy({ project }: { project: Project }) {
   const [current, setCurrent] = useState<number | null>(null);
   const cover = { file: project.cover, label: project.title + '项目封面' };
-  const sections = project.chapters.length ? project.chapters : [{ title: '作品展示', intro: '', images: project.gallery }];
+  const sections = project.chapters.length ? project.chapters : [{ title: '作品展示', images: project.gallery }];
   const items = [cover, ...sections.flatMap(section => section.images)];
   const others = projects.filter(item => item.slug !== project.slug);
   function artwork(item: Artwork, index: number, hero = false, gallery?: GalleryStyle, desktop?: SeriesWidth, phone?: SeriesWidth) {
@@ -114,7 +114,7 @@ export default function CaseStudy({ project }: { project: Project }) {
         <Image file={item.file} alt={item.label} sizes={sizes} eager={hero} nearby={!hero} fetchPriority={hero ? 'high' : 'low'} />
         <span className="art-zoom"><Maximize2 size={18} aria-hidden="true" /><span className="art-zoom-label">查看大图</span></span>
       </button>
-      {!hero && gallery?.captions !== false && <figcaption><h3>{item.label}</h3>{item.description && <p>{item.description}</p>}</figcaption>}
+      {!hero && gallery?.captions !== false && <figcaption><h3>{item.label}</h3></figcaption>}
     </figure>;
   }
   let imageIndex = 1;
@@ -126,16 +126,12 @@ export default function CaseStudy({ project }: { project: Project }) {
         <p className="eyebrow"><span>{project.type}</span>{project.year && <span>{project.year}</span>}</p>
         <h1>{project.title}<span>.</span></h1>
         <p className="case-lead">{project.line}</p>
-        {project.summary && <p>{project.summary}</p>}
         {project.nature && <p className="case-nature">{project.nature}</p>}
       </header>
       {artwork(cover, 0, true)}
       {project.thinking.length > 0 && <div className="case-thinking">
         {project.thinking.map(item => <section key={item.title}><h2>{item.title}</h2><p>{item.text}</p></section>)}
       </div>}
-      {project.chapterNavigation !== false && <nav aria-label="案例章节" className="case-outline">
-        {sections.map((section, index) => <a key={section.title} href={'#chapter-' + (index + 1)}>{section.title}</a>)}
-      </nav>}
       {sections.map((section, index) => {
         const gallery = project.galleries?.[section.title];
         const desktop = gallery?.layout === 'series' ? seriesWidths(section.images, gallery.columns ?? 3) : [];
@@ -153,7 +149,7 @@ export default function CaseStudy({ project }: { project: Project }) {
           }
         }
         return <section key={section.title} className="case-chapter" id={'chapter-' + (index + 1)}>
-          <header><h2>{section.title}</h2>{section.intro && <p>{section.intro}</p>}</header>
+          <header><h2>{section.title}</h2></header>
           <div className={gridClass}>
             {gallery?.layout === 'paired' ? rows : cards}
           </div>

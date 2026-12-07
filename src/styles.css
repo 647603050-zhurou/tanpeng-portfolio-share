@@ -309,14 +309,12 @@ img { display: block; max-width: 100%; }
 .art-trigger:hover .art-zoom { color: #1b1710; background: var(--project); }
 .case-art figcaption { padding: .9rem clamp(.9rem, 2vw, 1.45rem) 1.05rem; }
 .case-art figcaption h3 { font-size: 1.04rem; font-weight: 700; }
-.case-art figcaption p { line-height: 1.65; color: var(--muted); font-size: .95rem; margin-top: .35rem; }
 .case-thinking { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-top: clamp(1.5rem, 4vw, 3.25rem); }
 .case-thinking section { border-top: 1px solid var(--line); padding: .9rem 0 0; }
 .case-thinking h2 { font-size: 1.18rem; font-weight: 750; color: var(--project); margin-bottom: .55rem; }
-.case-thinking p, .case-chapter header p { color: var(--muted); line-height: 1.7; }
-.case-outline { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: clamp(2rem, 6vw, 4rem); }
-.case-outline a, .case-other a { display: inline-flex; min-height: 44px; align-items: center; padding: .35rem .9rem; border: 1px solid #7e6a51; border-radius: 99px; text-decoration: none; }
-.case-outline a:hover, .case-other a:hover { background: var(--project); color: #17130e; }
+.case-thinking p { color: var(--muted); line-height: 1.7; }
+.case-other a { display: inline-flex; min-height: 44px; align-items: center; padding: .35rem .9rem; border: 1px solid #7e6a51; border-radius: 99px; text-decoration: none; }
+.case-other a:hover { background: var(--project); color: #17130e; }
 .case-chapter { margin-top: clamp(2.75rem, 6vw, 6rem); }
 .case-chapter header, .case-other { padding-top: 1.2rem; border-top: 1px solid var(--line); }
 .case-chapter header h2, .case-other h2 { font-weight: 770; font-size: clamp(1.6rem, 4vw, 2.8rem); margin-bottom: .45rem; }
