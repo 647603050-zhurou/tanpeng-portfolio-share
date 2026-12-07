@@ -3,7 +3,7 @@ import type { CSSProperties, MouseEvent, PointerEvent, RefObject } from 'react';
 import { m as motion, useMotionValue, useReducedMotion, useScroll, useSpring, useTransform } from 'framer-motion';
 import type { MotionValue } from 'framer-motion';
 import { ArrowDown, ArrowUpRight, ChevronLeft, ChevronRight, PlusCircle } from 'lucide-react';
-import { detailUrl, experience, imageProps, intro, projects, projectsBySlug, specialties } from './data';
+import { detailUrl, experience, imageProps, projects, projectsBySlug, specialties } from './data';
 import type { Project } from './data';
 import { homeAltCover, homeCover, homeCoverSizes, homeLuoCover, portrait, portraitSizes } from './entry-media';
 import { ContactButton, Footer, Header, Image } from './Shared';
@@ -134,7 +134,6 @@ function About({ sectionRef }: { sectionRef: RefObject<HTMLElement> }) {
       </figure>
       <div className="about-text">
         <h3>谭鹏 <span>视觉与品牌设计师</span></h3>
-        <p className="about-lead">{intro}</p>
         <section className="experience" aria-labelledby="experience-title">
           <h3 id="experience-title">工作经历</h3>
           <ol>
@@ -196,7 +195,7 @@ function ProjectCard({ project, index, count, progress, title: Title }: {
   const scale = useTransform(progress, [offset + 0.16, offset + 0.48], [1, 1 - depth]);
   return <motion.article className="project-card" data-project={project.slug} style={{ scale: reduced ? 1 : scale, '--project': project.color, '--index': index } as CSSProperties}>
     <div className="card-head">
-      <div className="card-meta"><p className="eyebrow">{project.type}{project.year && <span>{project.year}</span>}</p><Title>{project.title}</Title><p>{project.line}</p></div>
+      <div className="card-meta"><p className="eyebrow">{project.type}{project.year && <span>{project.year}</span>}</p><Title>{project.title}</Title></div>
       <a className="pill case-link" href={detailUrl(project)}>查看项目详情</a>
     </div>
     <a className={project.details ? 'card-collage' : 'card-collage card-collage--cover'} href={detailUrl(project)} aria-label={'查看' + project.title + '项目详情'}>
