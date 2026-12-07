@@ -126,16 +126,16 @@ export default function CaseStudy({ project }: { project: Project }) {
         <p className="eyebrow"><span>{project.type}</span>{project.year && <span>{project.year}</span>}</p>
         <h1>{project.title}<span>.</span></h1>
         <p className="case-lead">{project.line}</p>
-        <p>{project.summary}</p>
+        {project.summary && <p>{project.summary}</p>}
         {project.nature && <p className="case-nature">{project.nature}</p>}
       </header>
       {artwork(cover, 0, true)}
       {project.thinking.length > 0 && <div className="case-thinking">
         {project.thinking.map(item => <section key={item.title}><h2>{item.title}</h2><p>{item.text}</p></section>)}
       </div>}
-      <nav aria-label="案例章节" className="case-outline">
+      {project.chapterNavigation !== false && <nav aria-label="案例章节" className="case-outline">
         {sections.map((section, index) => <a key={section.title} href={'#chapter-' + (index + 1)}>{section.title}</a>)}
-      </nav>
+      </nav>}
       {sections.map((section, index) => {
         const gallery = project.galleries?.[section.title];
         const desktop = gallery?.layout === 'series' ? seriesWidths(section.images, gallery.columns ?? 3) : [];
