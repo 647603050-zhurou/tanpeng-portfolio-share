@@ -35,133 +35,111 @@
         {
           "images": [
             {
-              "description": "以“超级烘焙屋 / SUPER BAKE”明确品牌定位，用大字号 SUPER 与黄色建立直接的视觉记忆。",
               "file": "projects/baobao-02.webp",
               "label": "品牌核心定位",
               "wide": false
             },
             {
-              "description": "围绕“吃鲍堡，没烦恼 / EAT BAOBAO NO WORRIES”表达轻松、快乐的品牌态度，与面包角色共同形成传播语言。",
               "file": "projects/baobao-03.webp",
               "label": "品牌核心广告语",
               "wide": false
             },
             {
-              "description": "中文名称、英文标识与面包角色形成不同组合，适配横向、竖向及小尺寸应用。",
               "file": "projects/page-8.webp",
               "label": "标志与角色组合",
               "wide": true
             },
             {
-              "description": "从黄色购物篮与面包产品中提取色彩和形态线索，将“丰富”与“烘焙”的概念融入品牌识别与面包角色。",
               "file": "projects/baobao-4.webp",
               "label": "品牌设计与灵感来源",
               "wide": true
             }
           ],
-          "intro": "以“超级烘焙屋”为品牌表达，将醒目的黄色、厚重的字标与面包角色组合起来，建立轻松、直接的视觉识别。",
           "title": "品牌定位与标志"
         },
         {
           "images": [
             {
-              "description": "牛角包、甜甜圈、蛋挞与汉堡等产品被转化为简洁的轮廓插画，与大字号 SUPER 构成主视觉。",
               "file": "projects/baobao-14.webp",
               "label": "烘焙产品插画",
               "wide": true
             },
             {
-              "description": "通过面包角色、弧形标语、圆形标签与功能图标，建立适合重复组合的品牌元素。",
               "file": "projects/baobao-15.webp",
               "label": "角色与辅助图形",
               "wide": false
             },
             {
-              "description": "将烤面包机、打蛋器、量杯等工具与产品、角色共同编排，补充品牌的日常烘焙语境。",
               "file": "projects/baobao-16.webp",
               "label": "烘焙场景插画",
               "wide": false
             }
           ],
-          "intro": "从烘焙产品和日常制作场景中提取图形，让品牌识别延展为可组合的插画、角色动作与辅助元素。",
           "title": "图形语言与角色延展"
         },
         {
           "images": [
             {
-              "description": "从基础识别延展到日常使用的品牌物料。",
               "file": "projects/page-12.webp",
               "label": "物料设计",
               "wide": false
             },
             {
-              "description": "以角色形象与 SUPER 字样形成醒目的胸牌视觉，延续黄色与黑白的对比。",
               "file": "projects/page-14.webp",
               "label": "胸牌应用",
               "wide": false
             },
             {
-              "description": "以大字号 SUPER 和面包角色建立第一视觉焦点，让不同包装共享同一套品牌语言。",
               "file": "projects/baobao-18.webp",
               "label": "手提纸袋与餐盒",
               "wide": true
             },
             {
-              "description": "以角色版和插画版两种构图展示包装延展，在共同色彩与字标下形成不同视觉节奏。",
               "file": "projects/baobao-19.webp",
               "label": "产品包装纸袋",
               "wide": false
             },
             {
-              "description": "将产品插画、品牌标语与品类信息集中编排，展示视觉系统在带提手包装上的应用。",
               "file": "projects/baobao-20.webp",
               "label": "冻点类包装",
               "wide": false
             }
           ],
-          "intro": "将字标、角色和插画延展到胸牌、手提袋与食品包装中，针对不同载体调整图形密度和信息层级，保持统一识别。",
           "title": "物料与包装应用"
         },
         {
           "images": [
             {
-              "description": "以黄色招牌、大字标与面包角色构成门头识别，两侧窗口延续品牌图形与色彩。",
               "file": "projects/baobao-space-1.webp",
               "label": "门头整体效果",
               "wide": true
             },
             {
-              "description": "将功能图标、面包角色与 BAO 标识组合到窗口及立体标识中，展示平面元素的空间延展。",
               "file": "projects/baobao-space-2.webp",
               "label": "门头左侧窗口",
               "wide": false
             },
             {
-              "description": "通过面包图形、角色表情与玻璃上的品牌标语，形成面向街道的展示画面。",
               "file": "projects/baobao-space-3.webp",
               "label": "橱窗与角色展示",
               "wide": false
             },
             {
-              "description": "以横向插画串联产品、烘焙工具和角色，并将角色形象延展到座凳与桌面细节。",
               "file": "projects/baobao-space-4.webp",
               "label": "墙面插画与休憩区",
               "wide": true
             },
             {
-              "description": "黄色灯带、顶部标语与墙面插画呼应品牌识别，展现陈列、收银和休憩区域的整体关系。",
               "file": "projects/baobao-space-5.webp",
               "label": "室内空间整体效果",
               "wide": false
             },
             {
-              "description": "将包装展示、柜台字标与墙面角色共同置于空间中，呈现不同品牌触点之间的视觉联系。",
               "file": "projects/baobao-space-6.webp",
               "label": "陈列区与收银台",
               "wide": false
             }
           ],
-          "intro": "通过门头、橱窗、墙面插画与产品陈列的空间效果图，展示品牌色彩、角色和辅助图形如何延展到门店场景。",
           "title": "门店空间效果图"
         }
       ],

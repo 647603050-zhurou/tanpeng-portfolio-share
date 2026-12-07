@@ -6,7 +6,7 @@ import { caseCovers } from './entry-media';
 
 export type Artwork = { file: string; label: string; description?: string; wide?: boolean };
 export type GalleryStyle = { layout?: 'paired' | 'compact' | 'series'; columns?: 3 | 4; captions?: boolean };
-type Chapter = { title: string; intro: string; images: Artwork[] };
+type Chapter = { title: string; intro?: string; images: Artwork[] };
 type SourceProject = {
   title: string; en: string; summary: string; hero: string; intro?: string;
   thinking: { title: string; text: string }[]; chapters: Chapter[]; gallery: Artwork[];

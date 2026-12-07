@@ -2,7 +2,7 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import type { CSSProperties, MouseEvent, PointerEvent, RefObject } from 'react';
 import { m as motion, useMotionValue, useReducedMotion, useScroll, useSpring, useTransform } from 'framer-motion';
 import type { MotionValue } from 'framer-motion';
-import { ArrowDown, ArrowUpRight, ChevronLeft, ChevronRight, PlusCircle } from 'lucide-react';
+import { ArrowUpRight, ChevronLeft, ChevronRight, PlusCircle } from 'lucide-react';
 import { detailUrl, experience, imageProps, projects, projectsBySlug, specialties } from './data';
 import type { Project } from './data';
 import { homeAltCover, homeCover, homeCoverSizes, homeLuoCover, portrait, portraitSizes } from './entry-media';
@@ -114,10 +114,6 @@ function Hero() {
         </div>
       </div>
       <div className="hero-bar">
-        <div className="hero-description">
-          <p>从品牌识别到包装与门店视觉，也持续创作商业海报和赛事内容。</p>
-          <a href="#projects" className="jump-link">浏览作品 <ArrowDown size={18} aria-hidden="true" /></a>
-        </div>
         <ContactButton />
       </div>
     </div>
