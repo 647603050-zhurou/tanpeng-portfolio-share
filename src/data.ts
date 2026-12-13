@@ -50,13 +50,13 @@ const editions: Edition[] = [
   },
   {
     slug: 'wanmotang', discipline: '品牌识别、角色设计、门店',
-    preview: '丸摩堂室外的熊猫装置',
+    preview: '丸摩堂鲜果茶门店正面与发光熊猫招牌',
     intro: '黑白熊猫抱着一杯鲜果茶，走出平面标志，坐在了店门口。',
     note: '门店为空间效果图。',
   },
   {
     slug: 'commercial', year: '2022—2025', discipline: '商业海报、数字视觉',
-    preview: '果汁系列绿色与红色创意海报',
+    preview: '青瓜暴柠、螺城记和大暑三张商业海报',
     intro: '用鲜果的切面表现酸甜，用蒸汽和油光表现热度。这里也收录了电竞与美业的活动海报。',
   },
 ];

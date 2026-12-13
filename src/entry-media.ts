@@ -21,8 +21,8 @@ export const fronts: Record<Slug, string> = {
   mozuofang: 'projects/mozuofang-hero.webp',
   luoxiaofen: 'projects/luoxiaofen-hero.webp',
   sports: caseCovers.sports,
-  wanmotang: 'wanmotang/outdoor-mascot.webp',
-  commercial: 'commercial/juice-organic.webp',
+  wanmotang: 'wanmotang/storefront.webp',
+  commercial: 'commercial/portfolio-cover.webp',
 };
 
 const images: Record<string, {width:number; height:number; widths:number[]; largeWidth?:number}> = media;
