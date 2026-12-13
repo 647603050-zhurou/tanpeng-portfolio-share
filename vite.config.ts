@@ -1,20 +1,17 @@
 import { defineConfig } from 'vite';
-import { caseCovers, caseCoverSizes, homeAltCover, homeCover, homeCoverSizes, portrait, portraitSizes } from './src/entry-media';
-import media from './src/media.json';
-
-const images: Record<string, { widths: number[] }> = media;
+import { caseCovers, caseCoverSizes, fronts, homeCoverSizes, sources } from './src/entry-media';
 
 export default defineConfig({
+  base: './',
   plugins: [{
     name: 'preload-portfolio-images',
     transformIndexHtml: {
       order: 'pre',
       handler(html) {
         const preview = (file: string, sizes: string, priority = 'high') => ({
-          files: images[file].widths.map(width => [width, 'media/' + width + '/' + file]), sizes, priority,
+          files: sources(file), sizes, priority,
         });
-        const home = [preview(homeCover, homeCoverSizes), preview(homeAltCover, homeCoverSizes, 'auto'),
-          preview(portrait, portraitSizes, 'auto')];
+        const home = [preview(fronts.baobao, homeCoverSizes), preview(fronts.ningcaichen, homeCoverSizes, 'auto')];
         const covers = Object.fromEntries(Object.entries(caseCovers).map(([key, file]) => [key, preview(file, caseCoverSizes)]));
         const preload = `<script>
             (() => {
