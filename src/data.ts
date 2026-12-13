@@ -56,7 +56,8 @@ const editions: Edition[] = [
   },
   {
     slug: 'commercial', year: '2022—2025', discipline: '商业海报、数字视觉',
-    preview: '青瓜暴柠、螺城记和大暑三张商业海报',
+    preview: '芒果冰淇淋与草莓饮品海报的双联灯箱效果图',
+    note: '封面为灯箱应用效果图。',
     intro: '用鲜果的切面表现酸甜，用蒸汽和油光表现热度。这里也收录了电竞与美业的活动海报。',
   },
 ];

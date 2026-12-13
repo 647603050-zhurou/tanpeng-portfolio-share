@@ -1630,5 +1630,14 @@
       840
     ],
     "largeWidth": 1672
+  },
+  "commercial/summer-lightboxes.webp": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      480,
+      840
+    ],
+    "largeWidth": 1536
   }
 }

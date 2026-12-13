@@ -36,21 +36,106 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .identity img { width: clamp(40px, 3.3vw, 58px); }
 .identity b { font-size: clamp(19px, 1.45vw, 25px); letter-spacing: -.035em; }
 .role { color: #454543; font-size: clamp(15px, 1.09vw, 19px); padding-left: 14px; border-left: 1px solid #aaa; line-height: 1; }
-.head nav { gap: clamp(30px, 3.25vw, 72px); font-size: clamp(16px, 1.14vw, 21px); font-weight: 500; }
-.head nav a { min-height: 44px; gap: 3px; position: relative; transition: color .2s; }
-.head nav svg { width: 1.12em; height: 1.12em; }
-.head nav a[aria-current]::before { content: ""; position: absolute; left: -14px; width: 7px; height: 7px; border-radius: 50%; background: var(--blue); }
-.story nav a[aria-current]::before { display: none; }
-.head .contents { position: relative; border: 0; margin: 0; }
-.head .contents summary { min-height: 44px; font: inherit; gap: 3px; padding: 0; }
-.head .contents[open] summary svg { transform: rotate(180deg); }
-.contents div {
-  position: absolute; top: calc(100% + 8px); right: -48px; width: min(78vw, 285px);
-  max-height: 70dvh; overflow: auto; padding: 10px 22px; background: var(--paper);
-  box-shadow: 0 14px 44px #2020201f; border: 1px solid var(--line);
+.rail {
+  --cell: clamp(72px, 5.5vw, 82px);
+  --slot: clamp(32px, 2.3vw, 36px);
+  --track: #ebebe7;
+  --offset: 0;
+  --radius: calc(var(--slot) / 2 + 4px);
+  position: relative;
+  z-index: 1;
+  padding: 4px;
+  font-size: clamp(15px, 1.05vw, 16px);
+  font-weight: 500;
+  line-height: 1.2;
+  background: var(--track);
+  border-radius: var(--radius);
 }
-.contents a + a { border-top: 1px solid var(--line); }
-.contents a { padding: 10px 0; }
+.rail[data-active="about"] { --offset: 1; }
+.rail[data-active="contact"] { --offset: 2; }
+.rail::before {
+  content: "";
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: var(--cell);
+  height: var(--slot);
+  background: white;
+  border-radius: var(--radius);
+  box-shadow: 0 1px 3px #19190c12;
+  transform: translateX(calc(var(--offset) * 100%));
+  transition: transform .31s cubic-bezier(.2,.8,.2,1);
+  pointer-events: none;
+}
+.rail > a, .rail .contents summary {
+  position: relative;
+  justify-content: center;
+  width: var(--cell);
+  height: 44px;
+  margin-block: calc((var(--slot) - 44px) / 2);
+  padding: 0;
+  gap: 3px;
+  font: inherit;
+  border-radius: var(--radius);
+  transition: color .18s, transform .18s;
+}
+.rail svg { width: 1em; height: 1em; stroke-width: 1.9; transition: transform .22s; }
+.rail > a[aria-current], .rail .contents[open] summary { color: var(--blue); }
+.rail .contents { margin: 0; border: 0; }
+.rail:has(.contents[open]) {
+  --offset: 1;
+  border-radius: var(--radius) var(--radius) 0 0;
+  filter: drop-shadow(0 7px 13px #2424131c);
+}
+.rail:has(.contents[open]) > a { color: inherit; }
+.rail .contents[open] summary svg { transform: rotate(180deg); }
+.rail .chapter-links {
+  position: absolute;
+  top: calc(100% - 1px);
+  right: 0;
+  width: 100%;
+  background: var(--track);
+  border-radius: 0 0 var(--radius) var(--radius);
+  padding: 4px 5px 6px;
+  max-height: calc(100dvh - var(--head) - 16px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  animation: reveal .16s ease-out;
+}
+@keyframes reveal { from { clip-path: inset(0 0 100%); } to { clip-path: inset(0); } }
+.rail .chapter-links a {
+  min-height: 39px;
+  padding: 8px 14px;
+  border-radius: calc(var(--radius) - 4px);
+  justify-content: space-between;
+  gap: 6px;
+  font-size: .94em;
+  line-height: 1.45;
+  transition: color .18s, background .18s;
+}
+.rail .chapter-links a[aria-current] { color: var(--blue); }
+.rail .chapter-links a[aria-current]::after {
+  content: "";
+  flex: 0 0 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.rail :focus-visible { outline-offset: -2px; }
+.rail > a:active, .rail summary:active { transform: scale(.96); }
+@media (hover: hover) {
+  .head .rail > a:hover, .rail .contents summary:hover { color: var(--blue); }
+  .rail > a:first-child:hover svg { transform: translateX(-2px); }
+  .rail > a:last-child:hover svg { transform: translate(1px,-1px); }
+}
+.rail .chapter-links a:is(:hover, :focus-visible, :active) { color: var(--blue); background: #fff; }
+@media (pointer: coarse) {
+  .rail .chapter-links a { min-height: 44px; }
+}
+@media (max-width: 700px) {
+  .rail { --cell: clamp(62px, 17vw, 71px); --slot: 32px; font-size: 14px; }
+  .rail .chapter-links a { padding-inline: 12px; font-size: 14px; }
+}
 @supports (animation-timeline: scroll()) {
   .story .head::after {
     content: ""; position: absolute; bottom: 0; left: 0; height: 2px; width: 100%;
@@ -59,7 +144,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   }
   @keyframes progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 }
-.head nav a:hover, summary:hover, .next:hover { color: var(--blue); }
+details:not(.contents) summary:hover, .next:hover { color: var(--blue); }
 
 .masthead {
   display: grid;
@@ -110,6 +195,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 @media (hover: hover) {
   .project:hover .front { transform: scale(1.05); }
   .wanmotang:hover .front { transform: scale(1.025); transform-origin: center 15%; }
+  .commercial:hover .front { transform: scale(1.024); }
   .project:hover .spread { transform: rotate(-8deg) scale(1.045); }
   .project:hover .legend { color: var(--blue); }
   .project:hover .project-arrow { transform: translate(2px, -3px); }
@@ -193,8 +279,6 @@ address a:hover { text-decoration: underline; text-underline-offset: .12em; text
   .identity img { width: 38px; }
   .identity b { font-size: 18px; }
   .role { display: none; }
-  .head nav { gap: 25px; font-size: 15px; }
-  .head nav a[aria-current]::before { left: -10px; width: 5px; height: 5px; }
   .masthead { margin: 7.5vw 0 11vw; }
   .switch { margin-right: -10px; gap: 0; }
   .switch button { width: 40px; }
@@ -239,7 +323,6 @@ address a:hover { text-decoration: underline; text-underline-offset: .12em; text
   .next svg { width: 8vw; }
 }
 @media (max-width: 360px) {
-  .head nav { gap: 17px; font-size: 14px; }
   .identity img { width: 32px; }
   .identity b { font-size: 16px; }
   .folio .legend { gap: 7px; }
