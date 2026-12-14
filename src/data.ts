@@ -34,7 +34,7 @@ const editions: Edition[] = [
   {
     slug: 'mozuofang', year: '2025', discipline: '品牌识别、包装、门店',
     preview: '嬷作坊蓝绿茶饮杯与吸管',
-    intro: '阿嬷的笑脸藏在一杯奶茶里。鲜茶绿和自然蓝从杯套延伸到整面店墙。',
+    intro: '戴上圆眼镜，奶茶杯就像极了阿嬷。',
     note: '门店为应用效果图。',
   },
   {
