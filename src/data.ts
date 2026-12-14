@@ -52,7 +52,7 @@ const editions: Edition[] = [
   {
     slug: 'wanmotang', discipline: '品牌识别、角色设计、门店',
     preview: '趴在丸摩堂黄色茶杯盖上的熊猫，杯旁放着西瓜和冰块',
-    intro: '做门头时，我借用了熊猫趴在杯盖上的姿势，让一只爪子搭在招牌下沿。',
+    intro: '熊猫一犯困，杯盖就成了枕头。',
   },
   {
     slug: 'commercial', year: '2022—2025', discipline: '商业海报、数字视觉',
