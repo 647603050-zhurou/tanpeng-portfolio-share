@@ -50,10 +50,10 @@ export default function CaseStudy({ project }: { project: Project }) {
     <main id="main" className="shell case-main">
       <header className="case-title">
         <div><h1>{title}</h1><p>{project.discipline}{year && <span>{year}</span>}</p></div>
-        <div className="brief">
-          <p>{project.intro}</p>
+        {(project.intro || project.note) && <div className="brief">
+          {project.intro && <p>{project.intro}</p>}
           {project.note && <p className="credit">{project.note}</p>}
-        </div>
+        </div>}
       </header>
       {panel(items[0], 0, caseCoverSizes)}
       {thinking.length > 0 && <details className="thinking">

@@ -54,16 +54,13 @@ function About() {
         <p>视觉与品牌设计师</p>
       </div>
     </div>
-    <div className="background">
-      <p>我为品牌设计标志、包装和门店视觉。近年专注体育赛事，从赛季主视觉到每一场直播的封面。</p>
-      <details>
-        <summary>工作经历 <Plus strokeWidth={1.6} aria-hidden="true" /></summary>
-        <ol>{experience.map(job => <li key={job.company}>
-          <span>{job.date}</span>
-          <div><h3>{job.company}</h3><p>{job.role}</p></div>
-        </li>)}</ol>
-      </details>
-    </div>
+    <details className="background">
+      <summary>工作经历 <Plus strokeWidth={1.6} aria-hidden="true" /></summary>
+      <ol>{experience.map(job => <li key={job.company}>
+        <span>{job.date}</span>
+        <div><h3>{job.company}</h3><p>{job.role}</p></div>
+      </li>)}</ol>
+    </details>
   </section>;
 }
 

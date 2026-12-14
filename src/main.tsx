@@ -1,5 +1,6 @@
 import { createRoot } from 'react-dom/client';
 import './styles.css';
+import './site-cursor.css';
 import { projects } from './data';
 import { Home } from './Home';
 import CaseStudy from './CaseStudy';

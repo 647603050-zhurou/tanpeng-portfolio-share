@@ -9,7 +9,7 @@ type Story = {
   title: string; en: string; thinking: { title: string; text: string }[]; chapters: Chapter[];
 };
 type Edition = {
-  slug: Slug; year?: string; discipline: string; note?: string; intro: string; preview: string;
+  slug: Slug; year?: string; discipline: string; note?: string; intro?: string; preview: string;
 };
 export type Project = Edition & Story & { cover: string; front: string };
 
@@ -47,7 +47,6 @@ const editions: Edition[] = [
     slug: 'sports', year: '2025—2026', discipline: '赛事海报、赛程、直播',
     preview: '夜场足球看台中央大屏上的《极速播报》主视觉',
     note: '封面为球场大屏应用效果图。',
-    intro: '赛前看对阵，赛后看结果。用球员、队色和大字，把每个时刻最重要的信息放在前面。',
   },
   {
     slug: 'wanmotang', discipline: '品牌识别、角色设计、门店',
@@ -58,7 +57,6 @@ const editions: Edition[] = [
     slug: 'commercial', year: '2022—2025', discipline: '商业海报、数字视觉',
     preview: '芒果冰淇淋与草莓饮品海报的双联灯箱效果图',
     note: '封面为灯箱应用效果图。',
-    intro: '用鲜果的切面表现酸甜，用蒸汽和油光表现热度。这里也收录了电竞与美业的活动海报。',
   },
 ];
 
