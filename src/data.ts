@@ -27,7 +27,7 @@ const editions: Edition[] = [
   },
   {
     slug: 'ningcaichen', discipline: '品牌识别、体验物料、空间标识',
-    preview: '宁采臣采耳体验馆的拱形入口',
+    preview: '长虹玻璃上的宁采臣金色人物标志',
     intro: '从宫廷建筑里借来一道拱门，框住人物标志，也串起了采耳体验馆的空间与器物。',
     note: '物料及门店为应用效果图。',
   },
