@@ -1648,5 +1648,15 @@
       840
     ],
     "largeWidth": 1536
+  },
+  "sports/stadium.webp": {
+    "width": 2400,
+    "height": 1200,
+    "widths": [
+      480,
+      840,
+      1440
+    ],
+    "largeWidth": 2400
   }
 }

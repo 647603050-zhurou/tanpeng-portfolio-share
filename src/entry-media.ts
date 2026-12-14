@@ -2,6 +2,7 @@ import media from './media.json';
 
 export const portrait = 'portrait.webp';
 export const homeCoverSizes = '(max-width: 700px) 100vw, (min-width: 1830px) 840px, 46vw';
+export const wideCoverSizes = '(max-width: 700px) 126vw, (min-width: 1856px) 1720px, 93vw';
 export const caseCoverSizes = '(min-width: 1550px) 1440px, 94vw';
 
 export const caseCovers = {
@@ -9,7 +10,7 @@ export const caseCovers = {
   ningcaichen: 'ningcaichen/fluted-glass.webp',
   mozuofang: 'projects/mozuofang-space-02.webp',
   luoxiaofen: 'luoxiaofen/luoxiaofen-67.webp',
-  sports: 'sports/portfolio-cover.webp',
+  sports: 'sports/stadium.webp',
   wanmotang: 'wanmotang/portfolio-cover.webp',
   commercial: 'commercial/summer-lightboxes.webp',
 } as const;

@@ -1,25 +1,17 @@
 import { useLayoutEffect, useState } from 'react';
 import { ArrowUpRight, Plus } from 'lucide-react';
 import { detailUrl, experience, projects, type Project } from './data';
-import { homeCoverSizes, portrait } from './entry-media';
+import { homeCoverSizes, portrait, wideCoverSizes } from './entry-media';
 import { Footer, Header, Image } from './Shared';
 import { Masthead } from './Masthead';
 
-const sportsPosters = ['poster-musiala-return', 'poster-world-football-day', 'poster-psg-champion', 'new-season', 'champion-spain'];
-
-function SportsSpread() {
-  return <div className="spread" aria-hidden="true">
-    {sportsPosters.map(name => <Image key={name} file={'sports/' + name + '.webp'} alt="" sizes="(max-width: 700px) 43vw, 22vw" />)}
-  </div>;
-}
-
 function ProjectLink({ project, index, list }: { project: Project; index: number; list: boolean }) {
   const { slug, title, front, preview, en, discipline } = project;
+  const sizes = list ? '145px' : slug === 'sports' ? wideCoverSizes : homeCoverSizes;
   return <a href={detailUrl(project)} className={'project ' + slug} id={'work-' + slug}>
     <div className="plate">
-      {!list && slug === 'sports' ? <SportsSpread /> :
-        <Image className="front" file={front} alt={preview} sizes={list ? '145px' : homeCoverSizes}
-          eager={index < 2} fetchPriority={index < 2 ? 'high' : 'auto'} />}
+      <Image className="front" file={front} alt={preview} sizes={sizes}
+        eager={index < 2} fetchPriority={index < 2 ? 'high' : 'auto'} />
     </div>
     <div className="legend">
       <h3>{title}</h3>
