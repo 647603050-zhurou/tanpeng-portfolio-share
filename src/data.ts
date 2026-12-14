@@ -51,9 +51,8 @@ const editions: Edition[] = [
   },
   {
     slug: 'wanmotang', discipline: '品牌识别、角色设计、门店',
-    preview: '丸摩堂鲜果茶门店正面与发光熊猫招牌',
-    intro: '黑白熊猫抱着一杯鲜果茶，走出平面标志，坐在了店门口。',
-    note: '门店为空间效果图。',
+    preview: '趴在丸摩堂黄色茶杯盖上的熊猫，杯旁放着西瓜和冰块',
+    intro: '做门头时，我借用了熊猫趴在杯盖上的姿势，让一只爪子搭在招牌下沿。',
   },
   {
     slug: 'commercial', year: '2022—2025', discipline: '商业海报、数字视觉',

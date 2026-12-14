@@ -1658,5 +1658,14 @@
       1440
     ],
     "largeWidth": 2400
+  },
+  "wanmotang/summer-panda.webp": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      480,
+      840
+    ],
+    "largeWidth": 1536
   }
 }

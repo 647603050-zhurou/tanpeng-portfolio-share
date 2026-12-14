@@ -1,12 +1,17 @@
 {
   "title": "丸摩堂",
   "en": "ONE MORE TIME",
-  "hero": "wanmotang/portfolio-cover.webp",
+  "hero": "wanmotang/summer-panda.webp",
   "thinking": [],
   "chapters": [
     {
       "title": "门店空间效果图",
       "images": [
+        {
+          "file": "wanmotang/portfolio-cover.webp",
+          "label": "门头熊猫造型与发光字特写",
+          "wide": true
+        },
         {
           "file": "wanmotang/storefront.webp",
           "label": "门店正面全景",

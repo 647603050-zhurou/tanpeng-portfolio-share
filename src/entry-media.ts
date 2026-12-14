@@ -11,7 +11,7 @@ export const caseCovers = {
   mozuofang: 'projects/mozuofang-space-02.webp',
   luoxiaofen: 'luoxiaofen/luoxiaofen-67.webp',
   sports: 'sports/stadium.webp',
-  wanmotang: 'wanmotang/portfolio-cover.webp',
+  wanmotang: 'wanmotang/summer-panda.webp',
   commercial: 'commercial/summer-lightboxes.webp',
 } as const;
 
@@ -22,7 +22,7 @@ export const fronts: Record<Slug, string> = {
   mozuofang: 'projects/mozuofang-hero.webp',
   luoxiaofen: 'projects/luoxiaofen-hero.webp',
   sports: caseCovers.sports,
-  wanmotang: 'wanmotang/storefront.webp',
+  wanmotang: caseCovers.wanmotang,
   commercial: caseCovers.commercial,
 };
 
