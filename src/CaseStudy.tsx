@@ -103,8 +103,7 @@ export default function CaseStudy({ project }: { project: Project }) {
     if (gallery?.layout === 'paired' && !item.wide) sizes = '(min-width: 1360px) 725px, (min-width: 681px) 55vw, 94vw';
     if (gallery?.layout === 'compact') sizes = '(min-width: 1120px) 332px, 31vw';
     if (desktop && phone && !item.wide) sizes = `(min-width: 1360px) ${Math.round(1232 * desktop.share)}px, (min-width: 681px) ${Math.round(94 * desktop.share)}vw, ${Math.round(94 * phone.share)}vw`;
-    const className = hero ? 'case-art case-cover' + (project.details ? '' : ' case-cover--natural')
-      : 'case-art' + (item.wide ? ' wide' : '');
+    const className = hero ? 'case-art case-cover' : 'case-art' + (item.wide ? ' wide' : '');
     const widthStyle = desktop && phone ? {
       '--series-desktop-share': desktop.share, '--series-desktop-neighbors': desktop.neighbors,
       '--series-phone-share': phone.share, '--series-phone-neighbors': phone.neighbors,
@@ -120,7 +119,7 @@ export default function CaseStudy({ project }: { project: Project }) {
   let imageIndex = 1;
   return <div id="top" style={{ '--project': project.color } as CSSProperties}>
     <Header casePage />
-    <main id="main" className="case-main shell">
+    <main id="main" className="case-main shell" data-project={project.slug}>
       <a className="back-link" href="./#projects"><ArrowLeft size={18} aria-hidden="true" />返回精选作品</a>
       <header className="case-heading">
         <p className="eyebrow"><span>{project.type}</span>{project.year && <span>{project.year}</span>}</p>

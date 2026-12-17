@@ -1,7 +1,7 @@
 {
   "title": "宁采臣",
   "en": "CAICHEN",
-  "hero": "ningcaichen/ningcaichen-01.webp",
+  "hero": "ningcaichen/fluted-glass.webp",
   "thinking": [
     {
       "title": "项目方向",
@@ -16,6 +16,7 @@
     {
       "title": "品牌定位与灵感",
       "images": [
+        { "file": "ningcaichen/ningcaichen-01.webp", "label": "宁采臣品牌识别", "wide": true },
         { "file": "ningcaichen/ningcaichen-02.webp", "label": "品牌定位" },
         { "file": "ningcaichen/ningcaichen-03.webp", "label": "宫廷美学、古法采耳与当代设计" },
         { "file": "ningcaichen/ningcaichen-05.webp", "label": "宫廷建筑与色彩参考" },

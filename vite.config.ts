@@ -1,8 +1,5 @@
 import { defineConfig } from 'vite';
-import { caseCovers, caseCoverSizes, homeAltCover, homeCover, homeCoverSizes, portrait, portraitSizes } from './src/entry-media';
-import media from './src/media.json';
-
-const images: Record<string, { widths: number[] }> = media;
+import { caseCovers, caseCoverSizes, homeAltCover, homeCover, homeCoverSizes, portrait, portraitSizes, sources } from './src/entry-media';
 
 export default defineConfig({
   plugins: [{
@@ -11,7 +8,7 @@ export default defineConfig({
       order: 'pre',
       handler(html) {
         const preview = (file: string, sizes: string, priority = 'high') => ({
-          files: images[file].widths.map(width => [width, 'media/' + width + '/' + file]), sizes, priority,
+          files: sources(file), sizes, priority,
         });
         const home = [preview(homeCover, homeCoverSizes), preview(homeAltCover, homeCoverSizes, 'auto'),
           preview(portrait, portraitSizes, 'auto')];

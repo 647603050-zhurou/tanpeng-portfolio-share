@@ -1,8 +1,7 @@
 import content from './content.json';
-import media from './media.json';
 import ningcaichen from './ningcaichen.json';
 import wanmotang from './wanmotang.json';
-import { caseCovers } from './entry-media';
+import { caseCovers, dimensions, sources } from './entry-media';
 
 export type Artwork = { file: string; label: string; wide?: boolean };
 export type GalleryStyle = { layout?: 'paired' | 'compact' | 'series'; columns?: 3 | 4; captions?: boolean };
@@ -20,35 +19,36 @@ type Presentation = {
 const presentations: Presentation[] = [
   {
     slug: 'baobao', year: '2025', type: '品牌识别 · 包装 · 门店',
-    line: '让学生路过时，一眼认出这家烘焙店。', color: '#ffd143',
+    line: '把一片吐司画成吉祥物，让它从面包袋一路走到店招上。', color: '#ffd143',
     cover: caseCovers.baobao,
     details: ['projects/baobao-18.webp', 'projects/baobao-14.webp'],
     nature: '外包设计项目 · 门店图为应用效果图',
   },
   {
     slug: 'mozuofang', year: '2025', type: '品牌识别 · 包装 · 门店',
-    line: '门头认店，杯套认品牌，小标签认品类。', color: '#8ed46a',
+    line: '戴上圆眼镜，奶茶杯就像极了阿嬷。', color: '#8ed46a',
     cover: caseCovers.mozuofang,
     details: ['projects/mozuofang-cup-sleeves.webp', 'projects/mozuofang-keyvisual.webp'],
   },
   {
     slug: 'ningcaichen', type: '品牌识别 · 体验物料 · 门店标识',
-    line: '把宫廷美学带入当代采耳体验。', color: '#ff9e52',
+    line: '从宫廷建筑里借来一道拱门，框住人物标志，也串起了采耳体验馆的空间与器物。', color: '#ff9e52',
     cover: caseCovers.ningcaichen,
     details: ['ningcaichen/ningcaichen-21.webp', 'ningcaichen/ningcaichen-31.webp'],
     nature: '物料与门店图为应用效果图',
   },
   {
     slug: 'luoxiaofen', year: '2020', type: '餐饮品牌 · 角色 · 门店',
-    line: '把螺蛳粉生产队的烟火气带到招牌、包装和餐桌。', color: '#ff8264',
+    line: '选料、熬汤、烫粉、做卤味，四个角色组成了螺小粉的“生产队”。', color: '#ff8264',
     cover: caseCovers.luoxiaofen,
     details: ['luoxiaofen/luoxiaofen-16.webp', 'luoxiaofen/luoxiaofen-31.webp'],
     nature: '门店图为应用效果图',
   },
   {
     slug: 'wanmotang', type: '品牌识别 · 角色形象 · 门店应用',
-    line: '从丸摩堂字标和熊猫角色，看到鲜果茶门店的视觉识别。', color: '#f5d442',
+    line: '熊猫一犯困，杯盖就成了枕头。', color: '#f5d442',
     cover: caseCovers.wanmotang,
+    details: ['wanmotang/portfolio-cover.webp', 'wanmotang/service-counter.webp'],
     nature: '门店图为空间效果图',
   },
   {
@@ -95,23 +95,21 @@ export const { experience, intro } = content;
 export const email = '993073358@qq.com';
 export const phone = '+86 178 0780 9326';
 
-type Media = { width: number; height: number; widths: number[] };
-const images: Record<string, Media> = media;
-const mediaRoot = import.meta.env.BASE_URL + 'media/';
+const base = import.meta.env.BASE_URL;
 export function imageRatio(file: string) {
-  const { width, height } = images[file];
+  const { width, height } = dimensions(file);
   return width / height;
 }
 export function imageProps(file: string, sizes: string) {
-  const { width, height, widths } = images[file];
-  const url = (size: number) => mediaRoot + size + '/' + file;
+  const { width, height } = dimensions(file);
+  const variants = sources(file);
   return {
-    src: url(widths[0]), srcSet: widths.map(size => url(size) + ' ' + size + 'w').join(', '),
+    src: base + variants[0][1], srcSet: variants.map(([w, path]) => base + path + ' ' + w + 'w').join(', '),
     width, height, sizes,
   };
 }
 export const detailUrl = (project: Project) => '?project=' + project.slug;
-export function fullImage(file: string) { return mediaRoot + 'large/' + file; }
+export function fullImage(file: string) { return base + 'media/large/' + file; }
 
 export const specialties = [
   { title: '品牌识别', description: '从品牌定位提取视觉线索，用字标、色彩、角色和辅助图形建立一套可延展的识别。', project: projectsBySlug.baobao },

@@ -12,6 +12,8 @@ const showcase = [
   { project: projectsBySlug.baobao, file: homeCover, label: '鲍堡芝手提纸袋和餐盒' },
   { project: projectsBySlug.mozuofang, file: homeAltCover, label: '嬷作坊蓝绿茶饮杯包装展示' },
   { project: projectsBySlug.luoxiaofen, file: homeLuoCover, label: '螺小粉手提纸袋、红盖纸杯与螺蛳粉' },
+  { project: projectsBySlug.ningcaichen, file: projectsBySlug.ningcaichen.cover, label: '长虹玻璃上的宁采臣金色人物标志' },
+  { project: projectsBySlug.wanmotang, file: projectsBySlug.wanmotang.cover, label: '趴在丸摩堂黄色茶杯盖上的熊猫，杯旁放着西瓜和冰块' },
 ];
 const featuredProjects = projects.slice(0, 5);
 const moreProjects = projects.slice(featuredProjects.length);
@@ -199,7 +201,7 @@ function ProjectCard({ project, index, count, progress, title: Title }: {
         {project.details.map(file => <Image file={file} key={file} alt="" sizes="(min-width: 900px) 35vw, 44vw" nearby fetchPriority="low" />)}
       </div>}
       <Image className="collage-cover" file={project.cover} alt={project.title + '项目封面'}
-        sizes={project.details ? '(min-width: 1050px) 640px, 92vw' : '(min-width: 1480px) 1390px, 90vw'} nearby fetchPriority="low" />
+        sizes={project.details ? '(max-width: 680px) 90vw, (min-width: 1600px) 910px, 57vw' : '(min-width: 1480px) 1390px, 90vw'} nearby fetchPriority="low" />
     </a>
   </motion.article>;
 }
