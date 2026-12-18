@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { ArrowLeft, ChevronLeft, ChevronRight, Maximize2, X, ZoomIn, ZoomOut } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Maximize2, X, ZoomIn, ZoomOut } from 'lucide-react';
 import type { CSSProperties, MouseEvent, TouchEvent } from 'react';
 import { detailUrl, fullImage, imageRatio, projects } from './data';
 import type { Artwork, GalleryStyle, Project } from './data';
@@ -118,9 +118,8 @@ export default function CaseStudy({ project }: { project: Project }) {
   }
   let imageIndex = 1;
   return <div id="top" style={{ '--project': project.color } as CSSProperties}>
-    <Header casePage />
+    <Header chapters={sections} />
     <main id="main" className="case-main shell" data-project={project.slug}>
-      <a className="back-link" href="./#projects"><ArrowLeft size={18} aria-hidden="true" />返回精选作品</a>
       <header className="case-heading">
         <p className="eyebrow"><span>{project.type}</span>{project.year && <span>{project.year}</span>}</p>
         <h1>{project.title}<span>.</span></h1>

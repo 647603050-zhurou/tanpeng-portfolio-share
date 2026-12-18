@@ -228,27 +228,8 @@ function Projects() {
 }
 
 export function Home() {
-  const [active, setActive] = useState('');
-  useEffect(() => {
-    let frame = 0;
-    const anchored = document.getElementById(location.hash.slice(1));
-    if (anchored) anchored.scrollIntoView({ behavior: 'instant' });
-    function sync() {
-      const position = Math.min(innerHeight * 0.45, 330);
-      const section = ['contact', 'projects', 'expertise', 'about'].find(id => {
-        const box = document.getElementById(id)?.getBoundingClientRect();
-        return box && box.top <= position && box.bottom > position;
-      });
-      setActive(section ?? '');
-    }
-    function scroll() { cancelAnimationFrame(frame); frame = requestAnimationFrame(sync); }
-    sync();
-    window.addEventListener('scroll', scroll, { passive: true });
-    window.addEventListener('resize', scroll);
-    return () => { cancelAnimationFrame(frame); window.removeEventListener('scroll', scroll); window.removeEventListener('resize', scroll); };
-  }, []);
   return <div id="top">
-    <Header active={active} />
+    <Header />
     <main id="main">
       <Hero />
       <AboutStack />
