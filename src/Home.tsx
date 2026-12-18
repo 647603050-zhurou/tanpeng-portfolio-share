@@ -174,8 +174,8 @@ function AboutStack() {
     return () => observer.disconnect();
   }, []);
 
-  return <div className="about-stack" style={{ '--about-height': aboutHeight + 'px' } as CSSProperties}>
-    <div id="about" className="about-track">
+  return <div id="about" className="about-stack" style={{ '--about-height': aboutHeight + 'px' } as CSSProperties}>
+    <div className="about-track">
       <div className="about-surface" aria-hidden="true" />
       <div className="about-reading">
         <About sectionRef={about} />

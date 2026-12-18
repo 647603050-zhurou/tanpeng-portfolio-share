@@ -3,7 +3,7 @@ import type { KeyboardEvent } from 'react';
 import { ArrowLeft, ArrowUpRight, ChevronDown } from 'lucide-react';
 
 export type NavigationProps = { chapters?: { title: string }[] };
-const destinations = ['contact', 'projects', 'expertise', 'about'] as const;
+const destinations = ['contact', 'projects', 'about'] as const;
 type Destination = typeof destinations[number];
 
 function visibleSection(): Destination {
@@ -42,7 +42,7 @@ function useActiveSection() {
     }
     function onHashChange() {
       const destination = destinations.find(id => location.hash === '#' + id);
-      jump(destination ?? 'projects');
+      jump(location.hash === '#expertise' ? 'about' : destination ?? 'projects');
     }
     update();
     window.addEventListener('scroll', update, { passive: true });
@@ -123,14 +123,12 @@ function Contents({ chapters }: Required<NavigationProps>) {
 export function Navigation({ chapters }: NavigationProps) {
   const { active, jump } = useActiveSection();
   const state = (id: Destination) => active === id ? 'location' as const : undefined;
-  return <nav className={chapters ? 'rail rail-case' : 'rail'} data-active={active} aria-label="主导航">
+  return <nav className="rail" data-active={active} aria-label="主导航">
     {chapters ?
       <a href="./#projects" aria-label="返回精选作品" aria-current={state('projects')}><ArrowLeft aria-hidden="true" />作品</a> :
       <a href="#projects" onClick={() => jump('projects')} aria-current={state('projects')}>作品</a>}
-    {chapters ? <Contents chapters={chapters} /> : <>
-      <a href="#about" onClick={() => jump('about')} aria-current={state('about')}>关于</a>
-      <a href="#expertise" onClick={() => jump('expertise')} aria-current={state('expertise')}>擅长</a>
-    </>}
+    {chapters ? <Contents chapters={chapters} /> :
+      <a href="#about" onClick={() => jump('about')} aria-current={state('about')}>关于</a>}
     <a href="#contact" onClick={() => jump('contact')} aria-current={state('contact')}>联系<ArrowUpRight aria-hidden="true" /></a>
   </nav>;
 }
