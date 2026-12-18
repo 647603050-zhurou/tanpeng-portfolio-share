@@ -3,6 +3,7 @@ import type { CSSProperties, PointerEvent } from 'react';
 import { ArrowUpRight, ChevronLeft, ChevronRight, X, ZoomIn, ZoomOut } from 'lucide-react';
 import { fullImage, imageRatio } from './data';
 import type { Artwork } from './data';
+import { useMobilePreview } from './use-mobile-preview';
 import './viewer.css';
 
 type ViewerProps = {
@@ -11,6 +12,11 @@ type ViewerProps = {
   onChange: (index: number) => void;
   onClose: () => void;
 };
+
+function Preview({ file, label }: Artwork) {
+  const { ref, backup } = useMobilePreview(file);
+  return <img ref={ref} src={backup || import.meta.env.BASE_URL + 'media/840/' + file} draggable={false} alt={label} />;
+}
 
 export default function Viewer({ items, index, onChange, onClose }: ViewerProps) {
   const dialog = useRef<HTMLDialogElement>(null);
@@ -103,7 +109,7 @@ export default function Viewer({ items, index, onChange, onClose }: ViewerProps)
     <div className={'viewer-stage' + (zoom ? ' zoomed' : '')} ref={stage}
       onPointerDown={start} onPointerMove={pan} onPointerUp={finish} onPointerCancel={() => { drag.current = null; }}>
       <div className="viewer-photo" ref={photo} style={{ '--ratio': imageRatio(item.file) } as CSSProperties}>
-        <img key={item.file} src={import.meta.env.BASE_URL + 'media/840/' + item.file} draggable={false} alt={item.label} />
+        <Preview key={item.file} {...item} />
         <img key={src} className={status} src={src} alt="" draggable={false}
           onLoad={() => setStatus('loaded')} onError={() => setStatus('failed')} />
       </div>

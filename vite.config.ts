@@ -12,7 +12,7 @@ async function coverStyles() {
   const previews = projects.flatMap(({ slug, front, pair }, index) =>
     [front, ...(pair ?? []).map(item => item.file)].map(async (file, i) => {
       const hero = index < 2;
-      const width = hero ? 320 : i === 0 ? 192 : 100;
+      const width = hero ? 224 : i === 0 ? 144 : 80;
       const image = await sharp(readFileSync(new URL('./public/media/480/' + file, import.meta.url)))
         .resize({ width }).webp({ quality: hero ? 60 : 48, effort: 5 }).toBuffer();
       const selector = '#work-' + slug + ' .plate:nth-child(' + (i + 1) + ') picture';
@@ -38,9 +38,12 @@ export default defineConfig({
             (() => {
               const covers = ${JSON.stringify(covers)};
               const project = new URLSearchParams(location.search).get('project');
-              if (location.hash || (!project && history.state?.view === 'list')) return;
+              const detail = Object.prototype.hasOwnProperty.call(covers, project);
+              const list = !detail && history.state && history.state.view === 'list';
+              if (detail || list) document.documentElement.dataset.pendingView = '';
+              if (location.hash || list) return;
               const mobile = matchMedia('${phoneMedia}').matches;
-              const entries = Object.prototype.hasOwnProperty.call(covers, project) ? [covers[project]] : ${JSON.stringify(home)};
+              const entries = detail ? [covers[project]] : ${JSON.stringify(home)};
               for (const { files, sizes, priority } of entries) {
                 const srcset = files.filter(([width]) => !mobile || width <= ${phoneWidth})
                   .map(([width, file]) => new URL(file, document.baseURI).href + ' ' + width + 'w').join(', ');
@@ -82,30 +85,17 @@ export default defineConfig({
         paint + '\ndrawRing(document.querySelector(".ring")!, 0);',
         'draw-ring.ts', { minify: true, format: 'iife', target: 'es2020' }
       );
-      // Leave the grid inert for case links and for a saved list view.
-      const initial = `<style>${await coverStyles()}</style><template id="home-markup">${markup}</template>
+      // Stream real links and images before the inline low-resolution backgrounds.
+      // Hidden lazy images stay idle when opening a detail link or a saved list.
+      const initial = `<div id="root">${markup}</div>
     <script>
       (() => {
-        const template = document.getElementById('home-markup');
-        const isProject = new URLSearchParams(location.search).has('project');
-        if (!isProject) {
-          const coverStatus = event => {
-            const img = event.target;
-            if (img instanceof HTMLImageElement && img.closest('.plate')) {
-              img.style.visibility = event.type === 'error' ? 'hidden' : '';
-            }
-          };
-          document.addEventListener('error', coverStatus, true);
-          document.addEventListener('load', coverStatus, true);
-        }
-        if (!isProject && !(history.state && history.state.view === 'list')) {
-          document.getElementById('root').append(template.content);
-          ${code}
-        }
-        template.remove();
+        if (document.documentElement.hasAttribute('data-pending-view')) return;
+        ${code}
       })();
-    </script>`;
-      return html.replace('<div id="root"></div>', match => match + initial);
+    </script>
+    <style>${await coverStyles()}</style>`;
+      return html.replace('<div id="root"></div>', () => initial);
     },
   }],
 });

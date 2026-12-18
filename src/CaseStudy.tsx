@@ -41,7 +41,7 @@ export default function CaseStudy({ project }: { project: Project }) {
     return <button className="panel" key={item.file} onClick={() => setCurrent(index)}
       aria-label={'放大查看' + item.label}>
       <Image file={item.file} alt={item.label} sizes={sizes} small={small}
-        eager={index === 0 && !location.hash} fetchPriority={index === 0 ? 'high' : 'auto'} />
+        eager={index < 3 && !location.hash} fetchPriority={index === 0 ? 'high' : 'auto'} />
       <span><Maximize2 aria-hidden="true" size={19} /></span>
     </button>;
   }

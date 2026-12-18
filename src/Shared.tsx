@@ -2,47 +2,22 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import type { ComponentPropsWithoutRef, CSSProperties } from 'react';
 import { ArrowLeft, ArrowUp, ArrowUpRight, Check, ChevronDown, Copy, Moon, Sun } from 'lucide-react';
 import { base, email, phone } from './data';
-import { dimensions, phoneMedia, phoneWidth, srcSet } from './entry-media';
-
-const waiting = new WeakMap<Element, () => void>();
-const nearby = typeof IntersectionObserver === 'undefined' ? null : new IntersectionObserver(entries => {
-  for (const entry of entries) {
-    if (!entry.isIntersecting) continue;
-    waiting.get(entry.target)?.();
-    nearby?.unobserve(entry.target);
-    waiting.delete(entry.target);
-  }
-}, { rootMargin: '360px 0px' });
+import { dimensions, phoneWidth, srcSet } from './entry-media';
+import { useMobilePreview } from './use-mobile-preview';
 
 export function Image({ file, sizes, eager = false, small = false, ...props }: ComponentPropsWithoutRef<'img'> & {
   file: string; sizes: string; eager?: boolean; small?: boolean;
 }) {
-  const slot = useRef<HTMLPictureElement>(null);
-  const [visible, setVisible] = useState(false);
-  const ready = eager || visible;
-  useEffect(() => {
-    if (ready) return;
-    if (!nearby || !matchMedia(phoneMedia).matches) {
-      setVisible(true);
-      return;
-    }
-    const node = slot.current!;
-    waiting.set(node, () => setVisible(true));
-    nearby.observe(node);
-    return () => {
-      nearby.unobserve(node);
-      waiting.delete(node);
-    };
-  }, [ready]);
-
+  const { ref, backup } = useMobilePreview(file);
   const { width, height, widths } = dimensions(file);
-  return <picture ref={slot} style={{ '--ratio': width / height } as CSSProperties}>
-    {ready && <>
-      <source media={phoneMedia} sizes={sizes} srcSet={srcSet(file, base, small ? 480 : phoneWidth)} />
-      <img {...props} width={width} height={height} sizes={sizes} srcSet={srcSet(file, base)}
-        src={base + 'media/' + widths[0] + '/' + file}
-        loading={eager ? 'eager' : 'lazy'} decoding="async" />
-    </>}
+  return <picture style={{ '--ratio': width / height } as CSSProperties}>
+    <source media="(min-width: 701px)" sizes={sizes} srcSet={srcSet(file, base)} />
+    <img {...props} ref={ref} width={width} height={height} sizes={sizes}
+      onError={event => { event.currentTarget.dataset.unavailable = ''; }}
+      onLoad={event => { delete event.currentTarget.dataset.unavailable; }}
+      srcSet={backup ? undefined : srcSet(file, base, small ? 480 : phoneWidth)}
+      src={backup || base + 'media/' + widths[0] + '/' + file}
+      loading={eager || backup ? 'eager' : 'lazy'} decoding="async" />
   </picture>;
 }
 

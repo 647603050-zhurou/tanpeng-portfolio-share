@@ -11,7 +11,7 @@ function ProjectLink({ project, index, list }: { project: Project; index: number
   const sizes = list ? '(max-width: 700px) 23vw, 150px' : slug === 'sports' ? wideCoverSizes : homeCoverSizes;
   const hero = <div className="plate">
     <Image className="front" file={front} alt={preview} sizes={sizes}
-      eager={index < 2} fetchPriority={index === 0 ? 'high' : 'auto'} />
+      fetchPriority={index === 0 ? 'high' : 'auto'} />
   </div>;
   return <a href={detailUrl(project)} className={'project ' + slug} id={'work-' + slug}
     aria-labelledby={'title-' + slug}>
@@ -67,7 +67,7 @@ function About() {
         <h3 id="directions-title">设计方向</h3>
         {directions.map(({title, project}) => <a key={title} href={detailUrl(project)}
           aria-label={title + '，查看' + project.title}>
-          <Image file={project.front} sizes="72px" alt="" />
+          <Image file={project.front} sizes={projects.slice(0, 2).includes(project) ? homeCoverSizes : '72px'} alt="" />
           {title}
           <ArrowUpRight aria-hidden="true" strokeWidth={1.6} />
         </a>)}
