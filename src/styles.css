@@ -505,10 +505,17 @@ img { display: block; max-width: 100%; }
 [data-theme="light"] .expertise .section-title span { color: var(--accent); }
 [data-theme="light"] .expertise :is(.skill-list, .skill) { border-color: #dad6cd; }
 [data-theme="light"] .expertise :is(.text-link, .skill[open] summary, .skill summary:hover) { color: var(--accent-text); }
+[data-theme="light"] .projects { background: #eeede9; --line: #d1cfc8; }
 [data-theme="light"] .project-card {
-  background: var(--bg); border-color: var(--line);
-  box-shadow: 0 -6px 24px #3225090a, 0 5px 18px #32250906;
+  background-color: var(--bg);
+  background-image: linear-gradient(
+    color-mix(in srgb, var(--project) 14%, white),
+    color-mix(in srgb, var(--project) 3%, white) 24rem
+  );
+  border-color: color-mix(in srgb, var(--project) 14%, var(--line));
+  box-shadow: 0 -9px 24px -10px #2f271c30, 0 12px 28px -14px #2f271c29;
 }
+[data-theme="light"] .card-collage img { outline: 1px solid #231c1014; outline-offset: -1px; }
 [data-theme="light"] :is(.project-card, .case-main) {
   --project-ink: color-mix(in srgb, var(--project) 41%, #15120c);
 }
