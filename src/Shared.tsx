@@ -1,6 +1,6 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import type { ComponentPropsWithoutRef } from 'react';
-import { ArrowLeft, ArrowUp, ArrowUpRight, Check, ChevronDown, Copy } from 'lucide-react';
+import { ArrowLeft, ArrowUp, ArrowUpRight, Check, ChevronDown, Copy, Moon, Sun } from 'lucide-react';
 import { email, imageProps, phone } from './data';
 
 export function Image({ file, sizes, eager = false, ...props }: ComponentPropsWithoutRef<'img'> & {
@@ -11,6 +11,42 @@ export function Image({ file, sizes, eager = false, ...props }: ComponentPropsWi
 
 type HeadProps = { chapters?: { title: string }[] };
 type Destination = 'projects' | 'about' | 'contact';
+
+const themeKey = 'tanpeng-v6-theme';
+
+function ThemeToggle() {
+  const [dark, setDark] = useState(() => document.documentElement.dataset.theme === 'dark');
+  const label = dark ? '切换到浅色主题' : '切换到深色主题';
+
+  useEffect(() => {
+    function sync() {
+      try { setDark(localStorage.getItem(themeKey) === 'dark'); } catch { /* tab-only preference */ }
+    }
+    function changed(event: StorageEvent) {
+      if (event.key === themeKey || event.key === null) sync();
+    }
+    window.addEventListener('pageshow', sync);
+    window.addEventListener('storage', changed);
+    return () => {
+      window.removeEventListener('pageshow', sync);
+      window.removeEventListener('storage', changed);
+    };
+  }, []);
+
+  useLayoutEffect(() => {
+    document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    document.querySelector('meta[name="theme-color"]')!.setAttribute('content', dark ? '#131416' : '#f8f8f5');
+  }, [dark]);
+
+  function toggle() {
+    setDark(!dark);
+    try { localStorage.setItem(themeKey, dark ? 'light' : 'dark'); } catch { /* storage disabled */ }
+  }
+
+  return <button type="button" className="theme-toggle" onClick={toggle} aria-label={label} title={label}>
+    <Moon aria-hidden="true" /><Sun aria-hidden="true" />
+  </button>;
+}
 
 function Contents({ chapters }: Required<HeadProps>) {
   const popup = useRef<HTMLDetailsElement>(null);
@@ -141,6 +177,7 @@ export function Header({ chapters }: HeadProps) {
           联系<ArrowUpRight aria-hidden="true" />
         </a>
       </nav>
+      <ThemeToggle />
     </div>
   </header>;
 }

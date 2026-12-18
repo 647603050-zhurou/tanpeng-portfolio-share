@@ -1,20 +1,28 @@
 import { useLayoutEffect, useState } from 'react';
-import { ArrowUpRight, Plus } from 'lucide-react';
-import { detailUrl, experience, projects, type Project } from './data';
+import { ArrowUpRight } from 'lucide-react';
+import { detailUrl, directions, experience, projects, type Project } from './data';
 import { homeCoverSizes, portrait, wideCoverSizes } from './entry-media';
 import { Footer, Header, Image } from './Shared';
 import { Masthead } from './Masthead';
 
 function ProjectLink({ project, index, list }: { project: Project; index: number; list: boolean }) {
   const { slug, title, front, preview, en, discipline } = project;
-  const sizes = list ? '145px' : slug === 'sports' ? wideCoverSizes : homeCoverSizes;
-  return <a href={detailUrl(project)} className={'project ' + slug} id={'work-' + slug}>
-    <div className="plate">
-      <Image className="front" file={front} alt={preview} sizes={sizes}
-        eager={index < 2} fetchPriority={index < 2 ? 'high' : 'auto'} />
-    </div>
+  const pair = list ? undefined : project.pair;
+  const sizes = list ? '(max-width: 700px) 23vw, 150px' : slug === 'sports' ? wideCoverSizes : homeCoverSizes;
+  const hero = <div className="plate">
+    <Image className="front" file={front} alt={preview} sizes={sizes}
+      eager={index < 2} fetchPriority={index < 2 ? 'high' : 'auto'} />
+  </div>;
+  return <a href={detailUrl(project)} className={'project ' + slug} id={'work-' + slug}
+    aria-labelledby={'title-' + slug}>
+    {pair ? <div className="triptych">
+      {hero}
+      {pair.map(({ file, label }) => <div className="plate" key={file}>
+        <Image file={file} alt={label} sizes="(max-width: 700px) 45vw, (min-width: 1856px) 420px, 23vw" />
+      </div>)}
+    </div> : hero}
     <div className="legend">
-      <h3>{title}</h3>
+      <h3 id={'title-' + slug}>{title}</h3>
       <span>{list ? discipline : en}</span>
       <ArrowUpRight className="project-arrow" strokeWidth={1.65} aria-hidden="true" />
     </div>
@@ -47,20 +55,31 @@ function Projects() {
 
 function About() {
   return <section id="about" aria-labelledby="profile-title">
-    <div className="bio">
-      <Image className="portrait" file={portrait} alt="谭鹏" sizes="(max-width: 700px) 28vw, 20vw" />
-      <div>
-        <h2 id="profile-title">谭鹏</h2>
-        <p>视觉与品牌设计师</p>
+    <div className="profile">
+      <div className="bio">
+        <Image className="portrait" file={portrait} alt="谭鹏" sizes="(max-width: 700px) 28vw, 15vw" />
+        <div>
+          <h2 id="profile-title">谭鹏</h2>
+          <p>视觉与品牌设计师</p>
+        </div>
       </div>
+      <nav className="directions" aria-labelledby="directions-title">
+        <h3 id="directions-title">设计方向</h3>
+        {directions.map(({title, project}) => <a key={title} href={detailUrl(project)}
+          aria-label={title + '，查看' + project.title}>
+          <Image file={project.front} sizes="72px" alt="" />
+          {title}
+          <ArrowUpRight aria-hidden="true" strokeWidth={1.6} />
+        </a>)}
+      </nav>
     </div>
-    <details className="background">
-      <summary>工作经历 <Plus strokeWidth={1.6} aria-hidden="true" /></summary>
+    <section className="background" aria-labelledby="experience-title">
+      <h3 id="experience-title">工作经历</h3>
       <ol>{experience.map(job => <li key={job.company}>
         <span>{job.date}</span>
-        <div><h3>{job.company}</h3><p>{job.role}</p></div>
+        <div><h4>{job.company}</h4><p>{job.role}</p></div>
       </li>)}</ol>
-    </details>
+    </section>
   </section>;
 }
 

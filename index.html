@@ -1,9 +1,17 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="light">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#f8f8f5" />
+    <script>
+      try {
+        if (localStorage.getItem('tanpeng-v6-theme') === 'dark') {
+          document.documentElement.dataset.theme = 'dark';
+          document.querySelector('meta[name="theme-color"]').content = '#131416';
+        }
+      } catch {}
+    </script>
     <link rel="icon" href="./tp.svg" />
     <meta name="robots" content="noindex" />
     <meta name="description" content="谭鹏的视觉与品牌设计作品集，涵盖品牌识别、包装、门店应用、商业海报和体育赛事视觉。" />

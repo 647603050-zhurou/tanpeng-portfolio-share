@@ -10,6 +10,7 @@ type Story = {
 };
 type Edition = {
   slug: Slug; year?: string; discipline: string; note?: string; intro?: string; preview: string;
+  pair?: [Artwork, Artwork];
 };
 export type Project = Edition & Story & { cover: string; front: string };
 
@@ -34,12 +35,20 @@ const editions: Edition[] = [
   {
     slug: 'mozuofang', year: '2025', discipline: '品牌识别、包装、门店',
     preview: '嬷作坊蓝绿茶饮杯与吸管',
+    pair: [
+      { file: 'projects/mozuofang-keyvisual.webp', label: '阿嬷手作奶茶的品牌插画' },
+      { file: 'projects/mozuofang-space-03.webp', label: '同一组插画在门店墙面的应用' },
+    ],
     intro: '戴上圆眼镜，奶茶杯就像极了阿嬷。',
     note: '门店为应用效果图。',
   },
   {
     slug: 'luoxiaofen', year: '2020', discipline: '品牌识别、插画、包装',
     preview: '螺小粉生产队的包装与餐食',
+    pair: [
+      { file: 'luoxiaofen/luoxiaofen-16.webp', label: '螺小粉生产队人物插画' },
+      { file: 'luoxiaofen/luoxiaofen-71.webp', label: '门店里的生产队人物墙绘' },
+    ],
     intro: '选料、熬汤、烫粉、做卤味，四个角色组成了螺小粉的“生产队”。',
     note: '门店为应用效果图。',
   },
@@ -74,6 +83,12 @@ export const projects: Project[] = editions.map(edition => {
 });
 
 export const { experience } = content;
+export const directions = [
+  { title: '品牌识别', slug: 'ningcaichen' },
+  { title: '包装与门店', slug: 'mozuofang' },
+  { title: '角色与插画', slug: 'luoxiaofen' },
+  { title: '赛事与直播', slug: 'sports' },
+].map(({ title, slug }) => ({ title, project: projects.find(p => p.slug === slug)! }));
 export const email = '993073358@qq.com';
 export const phone = '+86 178 0780 9326';
 const base = import.meta.env.BASE_URL;
