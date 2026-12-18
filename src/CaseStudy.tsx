@@ -37,10 +37,11 @@ export default function CaseStudy({ project }: { project: Project }) {
     if (anchor) document.getElementById(anchor)?.scrollIntoView({ behavior: 'instant' });
   }, []);
 
-  function panel(item: Artwork, index: number, sizes: string) {
+  function panel(item: Artwork, index: number, sizes: string, small = false) {
     return <button className="panel" key={item.file} onClick={() => setCurrent(index)}
       aria-label={'放大查看' + item.label}>
-      <Image file={item.file} alt={item.label} sizes={sizes} eager={index === 0} fetchPriority={index === 0 ? 'high' : 'auto'} />
+      <Image file={item.file} alt={item.label} sizes={sizes} small={small}
+        eager={index === 0 && !location.hash} fetchPriority={index === 0 ? 'high' : 'auto'} />
       <span><Maximize2 aria-hidden="true" size={19} /></span>
     </button>;
   }
@@ -72,7 +73,8 @@ export default function CaseStudy({ project }: { project: Project }) {
             style={{ '--cols': ratios.map(ratio => ratio + 'fr').join(' ') } as CSSProperties}>
             {row.map((item, index) => panel(item, item.index,
               row.length === 1 ? caseCoverSizes : '(max-width: 700px) ' +
-              (kind === 'landscape' || row.length === 3 ? 94 : 47) + 'vw, ' + Math.ceil(ratios[index] / sum * 94) + 'vw'))}
+              (kind === 'landscape' || row.length === 3 ? 94 : 47) + 'vw, ' + Math.ceil(ratios[index] / sum * 94) + 'vw',
+              kind === 'vertical' && (row.length === 2 || row.length === 4)))}
           </div>;
         })}
       </section>)}

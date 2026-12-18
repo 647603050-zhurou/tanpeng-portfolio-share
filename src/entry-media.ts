@@ -1,6 +1,8 @@
 import media from './media.json';
 
 export const portrait = 'portrait.webp';
+export const phoneMedia = '(max-width: 700px)';
+export const phoneWidth = 840;
 export const homeCoverSizes = '(max-width: 700px) 100vw, (min-width: 1830px) 840px, 46vw';
 export const wideCoverSizes = '(max-width: 700px) 126vw, (min-width: 1856px) 1720px, 93vw';
 export const caseCoverSizes = '(min-width: 1550px) 1440px, 94vw';
@@ -37,4 +39,9 @@ export function sources(file: string): [number, string][] {
     files.push([largeWidth, 'media/large/' + file]);
   }
   return files;
+}
+
+export function srcSet(file: string, base: string, maxWidth = Infinity) {
+  return sources(file).filter(([w]) => w <= maxWidth)
+    .map(([w, path]) => base + path + ' ' + w + 'w').join(', ');
 }

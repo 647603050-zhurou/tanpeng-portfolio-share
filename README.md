@@ -20,6 +20,7 @@ pnpm dev
 - 案例内容保存在 `src/content.json`、`src/ningcaichen.json`、`src/wanmotang.json`。图片和尺寸分别位于 `public/media/`、`src/media.json`。新增详情图时需提供 840 像素预览和 large 目录下的原图。
 - `src/Masthead.tsx` 绘制首页字标与蓝色圆环。`src/Home.tsx`、`src/CaseStudy.tsx` 和 `src/Viewer.tsx` 分别控制首页、详情和大图浏览。
 - 点击或轻触大图可缩放，放大后拖动平移。左右方向键或滑动可翻图，Esc 关闭。
+- 生产构建会从现有的 480 像素 WebP 图片生成首页内嵌预览，并预先渲染网格。修改封面后重新构建即可。手机在接近图片时加载清晰预览，点开详情中的大图才读取高清原图。
 
 ## 构建和发布
 

@@ -1,7 +1,7 @@
 import content from './content.json';
 import ningcaichen from './ningcaichen.json';
 import wanmotang from './wanmotang.json';
-import { caseCovers, dimensions, fronts, sources, type Slug } from './entry-media';
+import { caseCovers, dimensions, fronts, type Slug } from './entry-media';
 
 export type Artwork = { file: string; label: string; wide?: boolean };
 type Chapter = { title: string; images: Artwork[] };
@@ -91,18 +91,10 @@ export const directions = [
 ].map(({ title, slug }) => ({ title, project: projects.find(p => p.slug === slug)! }));
 export const email = '993073358@qq.com';
 export const phone = '+86 178 0780 9326';
-const base = import.meta.env.BASE_URL;
+export const base = import.meta.env?.BASE_URL ?? './';
 export function imageRatio(file: string) {
   const { width, height } = dimensions(file);
   return width / height;
-}
-export function imageProps(file: string, sizes: string) {
-  const { width, height } = dimensions(file);
-  const variants = sources(file);
-  return {
-    width, height, sizes, src: base + variants[0][1],
-    srcSet: variants.map(([w, path]) => base + path + ' ' + w + 'w').join(', '),
-  };
 }
 export const detailUrl = (project: Project) => '?project=' + project.slug;
 export const fullImage = (file: string) => base + 'media/large/' + file;

@@ -1,12 +1,49 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
-import type { ComponentPropsWithoutRef } from 'react';
+import type { ComponentPropsWithoutRef, CSSProperties } from 'react';
 import { ArrowLeft, ArrowUp, ArrowUpRight, Check, ChevronDown, Copy, Moon, Sun } from 'lucide-react';
-import { email, imageProps, phone } from './data';
+import { base, email, phone } from './data';
+import { dimensions, phoneMedia, phoneWidth, srcSet } from './entry-media';
 
-export function Image({ file, sizes, eager = false, ...props }: ComponentPropsWithoutRef<'img'> & {
-  file: string; sizes: string; eager?: boolean;
+const waiting = new WeakMap<Element, () => void>();
+const nearby = typeof IntersectionObserver === 'undefined' ? null : new IntersectionObserver(entries => {
+  for (const entry of entries) {
+    if (!entry.isIntersecting) continue;
+    waiting.get(entry.target)?.();
+    nearby?.unobserve(entry.target);
+    waiting.delete(entry.target);
+  }
+}, { rootMargin: '360px 0px' });
+
+export function Image({ file, sizes, eager = false, small = false, ...props }: ComponentPropsWithoutRef<'img'> & {
+  file: string; sizes: string; eager?: boolean; small?: boolean;
 }) {
-  return <img {...imageProps(file, sizes)} loading={eager ? 'eager' : 'lazy'} decoding="async" {...props} />;
+  const slot = useRef<HTMLPictureElement>(null);
+  const [visible, setVisible] = useState(false);
+  const ready = eager || visible;
+  useEffect(() => {
+    if (ready) return;
+    if (!nearby || !matchMedia(phoneMedia).matches) {
+      setVisible(true);
+      return;
+    }
+    const node = slot.current!;
+    waiting.set(node, () => setVisible(true));
+    nearby.observe(node);
+    return () => {
+      nearby.unobserve(node);
+      waiting.delete(node);
+    };
+  }, [ready]);
+
+  const { width, height, widths } = dimensions(file);
+  return <picture ref={slot} style={{ '--ratio': width / height } as CSSProperties}>
+    {ready && <>
+      <source media={phoneMedia} sizes={sizes} srcSet={srcSet(file, base, small ? 480 : phoneWidth)} />
+      <img {...props} width={width} height={height} sizes={sizes} srcSet={srcSet(file, base)}
+        src={base + 'media/' + widths[0] + '/' + file}
+        loading={eager ? 'eager' : 'lazy'} decoding="async" />
+    </>}
+  </picture>;
 }
 
 type HeadProps = { chapters?: { title: string }[] };
@@ -15,8 +52,8 @@ type Destination = 'projects' | 'about' | 'contact';
 const themeKey = 'tanpeng-v6-theme';
 
 function ThemeToggle() {
-  const [dark, setDark] = useState(() => document.documentElement.dataset.theme === 'dark');
-  const label = dark ? '切换到浅色主题' : '切换到深色主题';
+  const [dark, setDark] = useState(() => globalThis.document?.documentElement.dataset.theme === 'dark');
+  const label = '切换深浅主题';
 
   useEffect(() => {
     function sync() {
@@ -111,7 +148,7 @@ function Contents({ chapters }: Required<HeadProps>) {
 
 export function Header({ chapters }: HeadProps) {
   const casePage = !!chapters;
-  const base = casePage ? './' : '';
+  const home = casePage ? './' : '';
   const [active, setActive] = useState<Destination>('projects');
   const following = useRef(false);
   const timer = useRef(0);
@@ -163,12 +200,14 @@ export function Header({ chapters }: HeadProps) {
   return <header className="head">
     <a className="skip" href="#main">跳到正文</a>
     <div className="shell head-inner">
-      <a href={base || '#top'} className="identity" aria-label="谭鹏作品集首页">
-        <img src={import.meta.env.BASE_URL + 'tp.svg'} alt="" width="49" height="32" />
+      <a href={home || '#top'} className="identity" aria-label="谭鹏作品集首页">
+        <svg aria-hidden="true" width="49" height="32" viewBox="0 0 56 36">
+          <path fill="#233fff" fillRule="evenodd" d="M4 1h39C61 1 57 26 40 26h-7l-2 9H20l6-25h-5l-6 25H4l6-25H1zm33 9-2 8h4c6 0 7-8 2-8z" />
+        </svg>
         <b>谭鹏</b><span className="role">视觉与品牌设计师</span>
       </a>
       <nav className="rail" data-active={active} aria-label="主导航">
-        <a href={base + '#projects'} onClick={() => jump('projects')} aria-current={active === 'projects' ? 'location' : undefined}>
+        <a href={home + '#projects'} onClick={() => jump('projects')} aria-current={active === 'projects' ? 'location' : undefined}>
           {casePage && <ArrowLeft aria-hidden="true" />}作品
         </a>
         {chapters ? <Contents chapters={chapters} /> :

@@ -11,14 +11,14 @@ function ProjectLink({ project, index, list }: { project: Project; index: number
   const sizes = list ? '(max-width: 700px) 23vw, 150px' : slug === 'sports' ? wideCoverSizes : homeCoverSizes;
   const hero = <div className="plate">
     <Image className="front" file={front} alt={preview} sizes={sizes}
-      eager={index < 2} fetchPriority={index < 2 ? 'high' : 'auto'} />
+      eager={index < 2} fetchPriority={index === 0 ? 'high' : 'auto'} />
   </div>;
   return <a href={detailUrl(project)} className={'project ' + slug} id={'work-' + slug}
     aria-labelledby={'title-' + slug}>
     {pair ? <div className="triptych">
       {hero}
       {pair.map(({ file, label }) => <div className="plate" key={file}>
-        <Image file={file} alt={label} sizes="(max-width: 700px) 45vw, (min-width: 1856px) 420px, 23vw" />
+        <Image file={file} alt={label} small sizes="(max-width: 700px) 45vw, (min-width: 1856px) 420px, 23vw" />
       </div>)}
     </div> : hero}
     <div className="legend">
@@ -30,7 +30,7 @@ function ProjectLink({ project, index, list }: { project: Project; index: number
 }
 
 function Projects() {
-  const [list, setList] = useState(() => history.state?.view === 'list');
+  const [list, setList] = useState(() => globalThis.history?.state?.view === 'list');
   function switchView(showList: boolean) {
     setList(showList);
     history.replaceState({ ...history.state, view: showList ? 'list' : 'grid' }, '');
