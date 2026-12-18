@@ -15,14 +15,19 @@ function checkViewport() {
   });
 }
 
+// WebP dimensions can be available while the rest of the response is stalled.
+function loaded(img: HTMLImageElement) {
+  return img.complete && img.naturalWidth > 0;
+}
+
 export function useMobilePreview(file: string) {
   const ref = useRef<HTMLImageElement>(null);
   const [backup, setBackup] = useState('');
   useEffect(() => {
     const img = ref.current;
-    if (!img || !matchMedia(phoneMedia).matches || img.naturalWidth) return;
+    if (!img || !matchMedia(phoneMedia).matches || loaded(img)) return;
     if (backup) {
-      const retry = () => { if (!img.naturalWidth) setBackup(''); };
+      const retry = () => { if (!loaded(img)) setBackup(''); };
       window.addEventListener('online', retry);
       return () => window.removeEventListener('online', retry);
     }
@@ -56,10 +61,10 @@ export function useMobilePreview(file: string) {
       pending.delete(img);
       img.loading = 'eager';
       timer = window.setTimeout(() => {
-        if (img.naturalWidth || !img.isConnected) return;
+        if (loaded(img) || !img.isConnected) return;
         // Keep the original request alive until one of the two succeeds.
         probe = new Image();
-        probe.onload = () => { if (!img.naturalWidth) failed(); };
+        probe.onload = () => { if (!loaded(img)) failed(); };
         probe.src = url;
       }, 4000);
     });
